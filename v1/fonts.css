@@ -1,0 +1,5 @@
+/* mosaddik ui — fonts v1
+   Schibsted Grotesk: UI and text. Anek Bangla: Bangla. Fragment Mono: code and numbers.
+   Loaded from Google Fonts. An app that self-hosts can skip this file;
+   tokens.css only names the families. */
+@import url("https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@400;500;600&family=Fragment+Mono&family=Schibsted+Grotesk:ital,wght@0,400..800;1,400..600&display=swap");

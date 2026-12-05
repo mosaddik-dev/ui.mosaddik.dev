@@ -1,0 +1,23 @@
+{
+  "name": "mosaddik-ui",
+  "version": "1.4.0",
+  "private": true,
+  "description": "The component kit behind every mosaddik.dev tool. Plain CSS and one optional script, no framework and no build step.",
+  "homepage": "https://ui.mosaddik.dev",
+  "keywords": ["css", "components", "design-system", "ui-kit", "no-build"],
+  "style": "v1/mosaddik.css",
+  "main": "v1/ui.js",
+  "exports": {
+    ".": "./v1/mosaddik.css",
+    "./mosaddik.css": "./v1/mosaddik.css",
+    "./tokens.css": "./v1/tokens.css",
+    "./base.css": "./v1/base.css",
+    "./components.css": "./v1/components.css",
+    "./fonts.css": "./v1/fonts.css",
+    "./ui.js": "./v1/ui.js",
+    "./agent.md": "./agent.md",
+    "./package.json": "./package.json"
+  },
+  "files": ["v1/", "agent.md", "README.md"],
+  "sideEffects": true
+}

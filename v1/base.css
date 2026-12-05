@@ -1,0 +1,124 @@
+/* mosaddik ui — base v1
+   Reset and plain-element typography. Everything here is low-specificity
+   (:where) so an app's own CSS always wins. */
+
+:where(*, *::before, *::after) { box-sizing: border-box; }
+
+:where(html) {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+:where(body) {
+  margin: 0;
+  min-height: 100dvh;
+  background: var(--m-bg);
+  color: var(--m-ink);
+  font-family: var(--m-font);
+  font-size: var(--m-text-md);
+  line-height: var(--m-leading);
+  font-weight: var(--m-weight);
+  font-synthesis-weight: none;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+:where(:lang(bn)) { font-family: var(--m-font-bn); line-height: 1.7; }
+
+:where(h1, h2, h3, h4, h5, h6, p, figure, blockquote, dl, dd, ul, ol, pre) { margin: 0; }
+
+:where(h1, h2, h3, h4) {
+  font-weight: var(--m-weight-medium);
+  line-height: var(--m-leading-tight);
+  text-wrap: balance;
+}
+:where(h1) { font-size: var(--m-text-3xl); letter-spacing: -0.015em; }
+:where(h2) { font-size: var(--m-text-2xl); letter-spacing: -0.01em; }
+:where(h3) { font-size: var(--m-text-xl); line-height: var(--m-leading-snug); }
+:where(h4) { font-size: var(--m-text-lg); line-height: var(--m-leading-snug); }
+:where(p) { text-wrap: pretty; }
+
+:where(a) {
+  color: inherit;
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: var(--m-line-strong);
+  text-underline-offset: 0.22em;
+  transition: text-decoration-color var(--m-fast) var(--m-ease);
+}
+:where(a:hover) { text-decoration-color: currentColor; }
+
+:where(strong, b) { font-weight: var(--m-weight-strong); }
+:where(small) { font-size: var(--m-text-sm); }
+
+:where(code, kbd, samp, pre) { font-family: var(--m-font-mono); font-size: 0.875em; font-variant-ligatures: none; }
+:where(:not(pre) > code) {
+  padding: 0.1em 0.35em;
+  border-radius: var(--m-radius-sm);
+  background: var(--m-sunken);
+  color: var(--m-ink);
+}
+:where(pre) {
+  overflow-x: auto;
+  padding: var(--m-s-4);
+  border-radius: var(--m-radius);
+  background: var(--m-sunken);
+  line-height: 1.6;
+  tab-size: 2;
+}
+
+:where(hr) {
+  height: 0;
+  margin: var(--m-s-6) 0;
+  border: 0;
+  border-top: var(--m-border) solid var(--m-line);
+}
+
+:where(img, svg, video, canvas) { display: block; max-width: 100%; }
+:where(img, video) { height: auto; }
+
+:where(button, input, select, textarea) {
+  font: inherit;
+  color: inherit;
+  letter-spacing: inherit;
+}
+:where(button) { cursor: pointer; }
+:where(button:disabled) { cursor: not-allowed; }
+
+:where(table) { border-collapse: collapse; }
+
+:where(:focus-visible) { outline: none; box-shadow: var(--m-focus); }
+
+::selection { background: var(--m-signal-soft); color: var(--m-ink); }
+
+/* Native bits the kit doesn't draw itself (date pickers, a bare checkbox) take
+   the kit's ink, and the text cursor matches the text. */
+:where(html) {
+  accent-color: var(--m-ink);
+  caret-color: var(--m-ink);
+  scrollbar-color: color-mix(in srgb, var(--m-ink) 22%, transparent) transparent;
+}
+/* inner scroll areas get the thin bar; the page keeps the full one */
+:where(body *) { scrollbar-width: thin; }
+:where(input[type="file"])::file-selector-button { font: inherit; cursor: pointer; }
+
+/* Scrollbars: thin warm thumbs instead of the platform's grey slabs.
+   scrollbar-color covers Chrome, Edge and Firefox; Safari reads the -webkit- rules. */
+@supports not (scrollbar-color: auto) {
+  ::-webkit-scrollbar { width: 12px; height: 12px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb {
+    border: 3px solid transparent;
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--m-ink) 22%, transparent) padding-box;
+  }
+  ::-webkit-scrollbar-thumb:hover { background-color: color-mix(in srgb, var(--m-ink) 38%, transparent); }
+  ::-webkit-scrollbar-corner { background: transparent; }
+}
+
+:where([hidden]) { display: none !important; }
+
+/* numbers that sit in columns or change live should not jitter */
+:where(.m-num, time, data) { font-variant-numeric: tabular-nums; }

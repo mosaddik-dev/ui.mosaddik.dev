@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Releases · mosaddik ui</title>
+  <meta name="description" content="What changed in mosaddik ui, the component library behind every mosaddik.dev tool, release by release.">
+  <script>document.documentElement.classList.add("m-js");try{const t=localStorage.getItem("m-theme");if(t)document.documentElement.dataset.theme=t}catch{}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="v1/mosaddik.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Crect x='1' y='1' width='20' height='20' rx='5' fill='%231f1b16'/%3E%3Cpath d='M7 6v10M11 10v6M15 6v10' stroke='%23fdfbf7' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+  <script src="v1/ui.js" defer></script>
+  <style>
+    .r-head { padding: var(--m-s-16) 0 var(--m-s-10); }
+    .r-head h1 { font-size: var(--m-text-4xl); letter-spacing: -0.02em; }
+    .r-head p { margin-top: var(--m-s-3); max-width: 56ch; color: var(--m-ink-2); font-size: var(--m-text-lg); }
+
+    .r-list { padding-bottom: var(--m-s-24); }
+    .r-release {
+      display: grid;
+      grid-template-columns: 168px minmax(0, 1fr);
+      gap: var(--m-s-8);
+      padding: var(--m-s-10) 0;
+      border-top: var(--m-border) solid var(--m-line);
+      scroll-margin-top: 72px;
+    }
+    .r-when { position: sticky; top: 80px; align-self: start; display: flex; flex-direction: column; gap: var(--m-s-2); }
+    .r-version { font-family: var(--m-font-mono); font-size: var(--m-text-lg); color: var(--m-ink); text-decoration: none; }
+    .r-version:hover { text-decoration: underline; text-decoration-color: var(--m-line-strong); }
+    .r-date { color: var(--m-ink-3); font-size: var(--m-text-sm); }
+    .r-when .m-tag { align-self: flex-start; }
+
+    .r-body h2 { font-size: var(--m-text-xl); line-height: var(--m-leading-snug); }
+    .r-body > p { margin-top: var(--m-s-2); color: var(--m-ink-2); max-width: var(--m-measure); }
+    .r-group { margin-top: var(--m-s-6); }
+    .r-group h3 { display: flex; align-items: center; gap: var(--m-s-2); font-size: var(--m-text-sm); font-weight: var(--m-weight-medium); color: var(--m-ink-2); }
+    .r-group ul { margin-top: var(--m-s-2); padding-left: 1.15em; max-width: var(--m-measure); }
+    .r-group li { color: var(--m-ink); }
+    .r-group li + li { margin-top: var(--m-s-2); }
+    .r-group li span { color: var(--m-ink-2); }
+    .r-body .m-notice { margin-top: var(--m-s-6); max-width: var(--m-measure); }
+
+    @media (max-width: 720px) {
+      .r-head { padding-top: var(--m-s-10); }
+      .r-head h1 { font-size: var(--m-text-3xl); }
+      .r-release { grid-template-columns: 1fr; gap: var(--m-s-4); padding: var(--m-s-8) 0; }
+      .r-when { position: static; flex-direction: row; align-items: baseline; flex-wrap: wrap; gap: var(--m-s-3); }
+    }
+  </style>
+</head>
+<body>
+
+<header class="m-bar">
+  <a class="m-brand" href="./">
+    <svg class="m-brand__mark" viewBox="0 0 22 22" aria-hidden="true"><rect x="1" y="1" width="20" height="20" rx="5" style="fill:var(--m-ink)"/><path d="M7 6v10M11 10v6M15 6v10" style="stroke:var(--m-on-ink)" stroke-width="2" stroke-linecap="round"/></svg>
+    mosaddik ui<span class="m-brand__tool">releases</span>
+  </a>
+  <nav class="m-bar__nav" aria-label="Site">
+    <a class="m-bar__link" href="docs">Docs</a>
+    <a class="m-bar__link" href="releases" aria-current="page">Releases</a>
+  </nav>
+  <button class="m-btn m-btn--ghost m-btn--icon m-btn--sm" type="button" data-theme-toggle aria-label="Dark theme">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+  </button>
+</header>
+
+<main class="m-page m-page--narrow">
+  <div class="r-head">
+    <h1>Releases</h1>
+    <p>What changed in the kit, newest first. Anything under /v1/ only gets fixes and additions that can't break a live tool, so every v1 release is safe to pick up.</p>
+  </div>
+
+  <div class="r-list">
+    <!-- To add a release: copy one <article> below, put it at the top, and bump the
+         version in index.html (.d-version). Groups: Added, Changed, Fixed. Write what a
+         tool author sees, not how it was built. -->
+
+    <article class="r-release" id="v1.4">
+      <div class="r-when">
+        <a class="r-version" href="#v1.4">v1.4</a>
+        <time class="r-date" datetime="2026-12-05">5 December 2026</time>
+        <span class="m-tag m-tag--ok">Latest</span>
+      </div>
+      <div class="r-body">
+        <h2>Dashboards, charts, motion and five new inputs</h2>
+        <p>Everything needed to build an admin screen or a dashboard with the kit alone, a set of small motions that respect reduced motion, and the inputs that were still missing. See it all working in the <a href="examples/dashboard">dashboard example</a>.</p>
+        <div class="r-group">
+          <h3><span class="m-tag m-tag--info">Added: dashboards</span></h3>
+          <ul>
+            <li>App shell, <code>.m-shell</code>. <span>A sidebar that folds to icons on wide screens (remembered) and opens as a drawer on phones, a sticky top bar and a content area.</span></li>
+            <li>Stat card, <code>.m-stat</code>. <span>A label, a big number, a green or red change, and room for a spark chart.</span></li>
+            <li>Charts, <code>.m-chart</code>. <span>Bar, line, area, donut and spark, drawn as SVG with no library. They fit their box, follow the theme, show tooltips and carry a hidden table for screen readers.</span></li>
+            <li>Table upgrades. <span>Sortable columns, row checkboxes with select all, a bulk-action bar, row menus, a sticky head and an empty row.</span></li>
+            <li>Filter bar and chips, breadcrumbs, a stepper, and a progress ring.</li>
+            <li>Drawer, <code>.m-drawer</code>. <span>A dialog from the right, left or bottom.</span></li>
+            <li>Popover, <code>.m-popover</code>. <span>Rich content next to a button, opened with the native popover attribute.</span></li>
+            <li>Command palette, <code>.m-command</code>. <span>Opens on ⌘K or Ctrl K, filters as you type and runs links or actions.</span></li>
+          </ul>
+        </div>
+        <div class="r-group">
+          <h3><span class="m-tag m-tag--info">Added: inputs</span></h3>
+          <ul>
+            <li>Combobox. <span>A text field with suggestions from a datalist, in the kit's list.</span></li>
+            <li>Tags input, number stepper, one-time code boxes and star rating.</li>
+          </ul>
+        </div>
+        <div class="r-group">
+          <h3><span class="m-tag m-tag--info">Added: motion</span></h3>
+          <ul>
+            <li>Count-up numbers (<code>data-count-to</code>), a rolling number ticker (<code>.m-ticker</code>) and reveal on scroll (<code>data-reveal</code>, with a stagger).</li>
+            <li>Tabs slide one indicator between tabs, accordions open and close smoothly, toasts stack into a pile that fans out on hover, and skeletons shimmer.</li>
+          </ul>
+        </div>
+        <div class="r-group">
+          <h3><span class="m-tag">Changed</span></h3>
+          <ul>
+            <li>The head snippet now also adds the class <code>m-js</code>, so revealed content doesn't flash before the script runs. Old snippets keep working.</li>
+            <li><code>m-grid--fit</code> joins <code>m-grid--auto</code>: the same columns, but a short row stretches to fill the width.</li>
+            <li>New tokens: chart colors <code>--m-chart-1</code> to <code>-6</code>, and search, sort, arrow and star icons.</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="r-release" id="v1.3">
+      <div class="r-when">
+        <a class="r-version" href="#v1.3">v1.3</a>
+        <time class="r-date" datetime="2026-12-05">5 December 2026</time>
+      </div>
+      <div class="r-body">
+        <h2>Media players, layout and a new homepage</h2>
+        <p>Twelve new pieces, so more kinds of pages can be built with the kit alone. The site also has a homepage now, and the docs moved to <a href="docs">/docs</a>.</p>
+        <div class="r-group">
+          <h3><span class="m-tag m-tag--info">Added</span></h3>
+          <ul>
+            <li>Video player, <code>.m-video</code>. <span>Kit controls with seek, time, mute and full screen that hide while playing. A poster thumbnail, any shape with <code>--m-ratio</code>, and <code>m-video--cover</code> to fill the frame.</span></li>
+            <li>Audio player, <code>.m-audio</code>. <span>Cover, title, play, 10-second skips and a seek bar.</span></li>
+            <li>Avatar and avatar group, <code>.m-avatar</code>. <span>Initials or a picture in four sizes, with an optional status dot.</span></li>
+            <li>Pagination, image list, timeline and backdrop.</li>
+            <li>Container and grid, <code>.m-container</code> and <code>.m-grid</code>. <span>A 12-column grid that stacks on phones, an auto-fit grid, and a wide 1320px container.</span></li>
+            <li>Call to action, <code>.m-btn--arrow</code>. <span>A trailing arrow that nudges right on hover.</span></li>
+            <li>Card media, skeleton shapes, and a snackbar via <code>mui.toast(…, { place: "center" })</code>.</li>
+          </ul>
+        </div>
+        <div class="r-group">
+          <h3><span class="m-tag">Changed</span></h3>
+          <ul>
+            <li>Avatars in a group overlap a little less.</li>
+            <li>The docs moved from / to <a href="docs">/docs</a>. Old links to sections, like /#button, go straight to the right place in the docs.</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="r-release" id="v1.2">
+      <div class="r-when">
+        <a class="r-version" href="#v1.2">v1.2</a>
+        <time class="r-date" datetime="2026-12-05">5 December 2026</time>
+      </div>
+      <div class="r-body">
+        <h2>Color picker</h2>
+        <p>Color fields now open the kit's own picker instead of the platform's dialog, in both themes.</p>
+        <div class="r-group">
+          <h3><span class="m-tag m-tag--info">Added</span></h3>
+          <ul>
+            <li>A saturation and brightness area, a hue slider and a hex field you can type or paste into.</li>
+            <li>Swatches. <span>Give the input a <code>list</code> pointing at a <code>&lt;datalist&gt;</code> of colors and they show under the picker.</span></li>
+            <li>An eyedropper button, in browsers that can pick a color from the screen.</li>
+            <li>Keyboard support. <span>Arrow keys move the color, Shift moves it faster, Enter or Escape closes it.</span></li>
+          </ul>
+        </div>
+        <div class="r-group">
+          <h3><span class="m-tag m-tag--info">Install</span></h3>
+          <ul>
+            <li>Download a copy, <a href="download/mosaddik-ui.zip">mosaddik-ui.zip</a>. <span>Put the folder in your site and link it from there, so the site keeps working even if ui.mosaddik.dev is down. Each release also has a pinned zip, like <code>mosaddik-ui-1.2.0.zip</code>.</span></li>
+            <li>The CDN keeps working as before.</li>
+          </ul>
+        </div>
+        <div class="r-group">
+          <h3><span class="m-tag m-tag--info">For agents</span></h3>
+          <ul>
+            <li>Agent instructions at <a href="agent.md">/agent.md</a>. <span>Install steps, rules, tokens and the exact markup for every component, written for coding agents. <code>/llms.txt</code> points to it.</span></li>
+            <li>A Copy prompt button at the top of the docs. <span>Paste it into any coding agent and it builds with the kit.</span></li>
+          </ul>
+        </div>
+        <div class="m-notice m-notice--info">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+          <div class="m-notice__body">
+            <span class="m-notice__title">Nothing to change in your tool</span>
+            <p>Any <code>&lt;input class="m-input" type="color"&gt;</code> gets it, and still fires input and change as before. Add <code>data-native</code> to keep the platform's dialog.</p>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="r-release" id="v1.1">
+      <div class="r-when">
+        <a class="r-version" href="#v1.1">v1.1</a>
+        <time class="r-date" datetime="2026-12-05">5 December 2026</time>
+      </div>
+      <div class="r-body">
+        <h2>Custom select list and styled native inputs</h2>
+        <p>The parts the browser used to draw on its own, like the open list of a select or the search clear button, now look like the rest of the kit in both themes.</p>
+
+        <div class="r-group">
+          <h3><span class="m-tag m-tag--info">Added</span></h3>
+          <ul>
+            <li>Select opens the kit's own list. <span>A check marks the chosen value, groups get quiet labels, and the chevron turns when it opens. Chrome and Edge draw it natively; ui.js builds the same list in Firefox and Safari and keeps the real select in sync, so forms, labels and change events don't change.</span></li>
+            <li>Meter, <code>.m-meter</code>. <span>For amounts with good and bad ranges, like storage used. Turns green, amber or red from low, high and optimum.</span></li>
+            <li>Icon tokens. <span><code>--m-icon-chevron</code>, <code>-check</code>, <code>-x</code>, <code>-calendar</code> and <code>-clock</code>, for use as CSS masks in any color.</span></li>
+          </ul>
+        </div>
+
+        <div class="r-group">
+          <h3><span class="m-tag">Changed</span></h3>
+          <ul>
+            <li>Search fields show a quiet clear button instead of the platform's x.</li>
+            <li>Date and time fields use the kit's calendar and clock icons, and the part being edited takes the soft accent.</li>
+            <li>Number fields drop the spinner arrows. <span>Arrow keys still step the value.</span></li>
+            <li>Color fields show only the swatch, in the field's shape. File fields get the kit's small button.</li>
+            <li>Autofilled fields keep the kit's surface instead of turning yellow or blue.</li>
+            <li>Scrollbars are thin and warm on every page, and the text cursor matches the text.</li>
+          </ul>
+        </div>
+
+        <div class="m-notice m-notice--info">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+          <div class="m-notice__body">
+            <span class="m-notice__title">Nothing to change in your tool</span>
+            <p>Keep using <code>&lt;select class="m-select"&gt;</code> and <code>.m-input</code> as before. The new look arrives with the next page load.</p>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="r-release" id="v1.0">
+      <div class="r-when">
+        <a class="r-version" href="#v1.0">v1.0</a>
+        <time class="r-date" datetime="2026-12-04">4 December 2026</time>
+      </div>
+      <div class="r-body">
+        <h2>First release</h2>
+        <p>One stylesheet and one optional script for every mosaddik.dev tool, with no framework and no build step.</p>
+        <div class="r-group">
+          <h3><span class="m-tag m-tag--info">Added</span></h3>
+          <ul>
+            <li>Tokens for color, type, spacing, shape, depth and motion, in light and dark.</li>
+            <li>Buttons, menus, keycaps and tooltips.</li>
+            <li>Text fields, select, checkbox, radio, switch, segmented control, slider and dropzone.</li>
+            <li>Cards, stage, file rows, tables, tags, tabs and accordions.</li>
+            <li>Progress, spinners, skeletons, notices, toasts, dialogs and empty states.</li>
+            <li>The app bar and footer every tool shares.</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+  </div>
+</main>
+
+<footer class="m-foot">
+  <span>mosaddik ui</span>
+  <a href="docs">Docs</a>
+  <a href="releases">Releases</a>
+  <span class="m-foot__end"><a href="https://mosaddik.dev">mosaddik.dev</a></span>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,1716 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Docs · mosaddik ui</title>
+  <meta name="description" content="The buttons, fields, colors and type every mosaddik.dev tool is built from. Plain CSS and one optional script.">
+  <script>document.documentElement.classList.add("m-js");try{const t=localStorage.getItem("m-theme");if(t)document.documentElement.dataset.theme=t}catch{}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="v1/mosaddik.css">
+  <link rel="stylesheet" href="site/docs.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Crect x='1' y='1' width='20' height='20' rx='5' fill='%231f1b16'/%3E%3Cpath d='M7 6v10M11 10v6M15 6v10' stroke='%23fdfbf7' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+  <script src="v1/ui.js" defer></script>
+  <script src="site/docs.js" defer></script>
+</head>
+<body>
+
+<!-- Lucide icons (lucide.dev), 24px grid, used at 16px -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-upload" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></symbol>
+    <symbol id="i-error" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></symbol>
+    <symbol id="i-ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+    <symbol id="i-more" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/></symbol>
+    <symbol id="i-pencil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21.17 6.81a1 1 0 0 0-3.98-3.98L3.84 16.17a2 2 0 0 0-.5.83l-1.32 4.35a.5.5 0 0 0 .62.62l4.35-1.32a2 2 0 0 0 .83-.5z"/><path d="m15 5 4 4"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.09-3.09a2 2 0 0 0-2.82 0L6 21"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+    <symbol id="i-inbox" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-6l-2 3h-4l-2-3H2"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="i-mark" viewBox="0 0 22 22"><rect x="1" y="1" width="20" height="20" rx="5" style="fill:var(--m-ink)"/><path d="M7 6v10M11 10v6M15 6v10" style="stroke:var(--m-on-ink)" stroke-width="2" stroke-linecap="round"/></symbol>
+  </defs>
+</svg>
+
+<div class="d-shell">
+
+  <aside class="d-side" aria-label="Contents">
+    <div class="d-side__head">
+      <a class="m-brand" href="./"><svg class="m-brand__mark"><use href="#i-mark"></use></svg>mosaddik ui</a>
+      <a class="d-version" href="releases" data-tip="Releases" data-tip-pos="bottom">v1.4</a>
+      <button class="m-btn m-btn--ghost m-btn--icon m-btn--sm" type="button" data-theme-toggle aria-label="Dark theme" data-tip="Theme" data-tip-pos="bottom">
+        <svg><use href="#i-moon"></use></svg>
+      </button>
+    </div>
+    <nav class="d-nav">
+      <div class="d-nav__group">
+        <div class="d-nav__label">Start</div>
+        <a href="#agent">Build with an agent</a>
+        <a href="#example">Example</a>
+        <a href="#install">Install</a>
+        <a href="#rules">Rules</a>
+        <a href="releases">Releases</a>
+      </div>
+      <div class="d-nav__group">
+        <div class="d-nav__label">Foundations</div>
+        <a href="#color">Color</a>
+        <a href="#type">Type</a>
+        <a href="#space">Spacing</a>
+        <a href="#shape">Shape and depth</a>
+        <a href="#motion">Motion</a>
+      </div>
+      <div class="d-nav__group">
+        <div class="d-nav__label">Layout</div>
+        <a href="#layout">Container, stack and grid</a>
+        <a href="#shell">App shell</a>
+      </div>
+      <div class="d-nav__group">
+        <div class="d-nav__label">Actions</div>
+        <a href="#button">Button</a>
+        <a href="#menu">Menu</a>
+        <a href="#keycap">Keycap</a>
+        <a href="#tooltip">Tooltip</a>
+        <a href="#pagination">Pagination</a>
+        <a href="#breadcrumbs">Breadcrumbs</a>
+        <a href="#command">Command palette</a>
+      </div>
+      <div class="d-nav__group">
+        <div class="d-nav__label">Inputs</div>
+        <a href="#field">Text field</a>
+        <a href="#native">Native inputs</a>
+        <a href="#select">Select</a>
+        <a href="#check">Checkbox and radio</a>
+        <a href="#switch">Switch</a>
+        <a href="#segmented">Segmented control</a>
+        <a href="#range">Slider</a>
+        <a href="#drop">Dropzone</a>
+        <a href="#combobox">Combobox</a>
+        <a href="#tags-input">Tags input</a>
+        <a href="#number">Number stepper</a>
+        <a href="#otp">One-time code</a>
+        <a href="#rating">Rating</a>
+      </div>
+      <div class="d-nav__group">
+        <div class="d-nav__label">Display</div>
+        <a href="#card">Card</a>
+        <a href="#stage">Stage</a>
+        <a href="#video">Video player</a>
+        <a href="#audio">Audio player</a>
+        <a href="#file">File row</a>
+        <a href="#table">Table</a>
+        <a href="#image-list">Image list</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#tag">Tag and status</a>
+        <a href="#avatar">Avatar</a>
+        <a href="#tabs">Tabs</a>
+        <a href="#details">Accordion</a>
+      </div>
+      <div class="d-nav__group">
+        <div class="d-nav__label">Dashboard</div>
+        <a href="#stat">Stat card</a>
+        <a href="#charts">Charts</a>
+        <a href="#filterbar">Filter bar</a>
+        <a href="#stepper">Stepper</a>
+      </div>
+      <div class="d-nav__group">
+        <div class="d-nav__label">Feedback</div>
+        <a href="#progress">Progress and skeleton</a>
+        <a href="#notice">Notice</a>
+        <a href="#toast">Toast and snackbar</a>
+        <a href="#dialog">Dialog</a>
+        <a href="#drawer">Drawer</a>
+        <a href="#popover">Popover</a>
+        <a href="#backdrop">Backdrop</a>
+        <a href="#empty">Empty state</a>
+        <a href="#ring">Progress ring</a>
+      </div>
+      <div class="d-nav__group">
+        <div class="d-nav__label">Motion</div>
+        <a href="#count">Count-up and ticker</a>
+        <a href="#reveal">Reveal on scroll</a>
+      </div>
+      <div class="d-nav__group">
+        <div class="d-nav__label">Page</div>
+        <a href="#bar">App bar and footer</a>
+      </div>
+    </nav>
+  </aside>
+
+  <div>
+    <div class="d-topbar">
+      <button class="m-btn m-btn--ghost m-btn--icon" type="button" data-nav-open aria-label="Open contents"><svg><use href="#i-menu"></use></svg></button>
+      <a class="m-brand" href="./"><svg class="m-brand__mark"><use href="#i-mark"></use></svg>mosaddik ui</a>
+      <button class="m-btn m-btn--ghost m-btn--icon" type="button" data-theme-toggle aria-label="Dark theme"><svg><use href="#i-moon"></use></svg></button>
+    </div>
+
+    <main class="d-main" id="top">
+      <div class="d-content">
+
+        <!-- ================================================= intro -->
+        <header class="d-intro">
+          <h1>Docs</h1>
+          <p>Every component, token and rule in mosaddik ui, with live examples. The buttons, fields, colors and type every mosaddik.dev tool is built from. Plain CSS and one small optional script, with no framework and no build step.</p>
+          <div class="m-card d-agent" id="agent">
+            <div class="d-agent__head">
+              <span class="m-card__title">Build with an agent</span>
+              <span class="m-meta">Paste it into Claude Code, Cursor, Codex or any coding agent. It reads the instructions and builds with the kit.</span>
+            </div>
+            <p class="d-agent__prompt" id="agent-prompt">Use mosaddik ui for this project's interface. Before you write any UI, read https://ui.mosaddik.dev/agent.md and follow it exactly: download the kit into the project, build with its m- classes and tokens instead of custom CSS, and go through its checklist before you finish.</p>
+            <div class="m-row">
+              <button class="m-btn m-btn--primary" type="button" data-copy="#agent-prompt"><svg><use href="#i-copy"></use></svg><span data-copy-label>Copy prompt</span></button>
+              <a class="m-btn m-btn--ghost" href="agent.md">Read the agent instructions</a>
+            </div>
+          </div>
+          <div class="m-row">
+            <a class="m-btn" href="#install">Install by hand</a>
+            <a class="m-btn" href="#button">Browse components</a>
+            <a class="m-btn m-btn--ghost" href="releases">What's new in v1.4</a>
+          </div>
+        </header>
+
+        <!-- ================================================= example -->
+        <section class="d-section" id="example" style="padding-top:0">
+          <div class="m-card x-tool">
+            <div class="m-card__head">
+              <span class="m-card__title">Password generator</span>
+              <span class="m-meta">Built only from this kit</span>
+            </div>
+            <div class="m-stage m-stage--plain x-stage">
+              <div class="x-pass" id="x-pass" aria-live="polite"></div>
+            </div>
+            <div class="x-controls">
+              <div class="m-field">
+                <div class="x-len"><label class="m-label" for="x-len">Length</label><output id="x-len-out" for="x-len">20</output></div>
+                <input class="m-range" id="x-len" type="range" min="8" max="48" value="20">
+              </div>
+              <hr class="m-divider">
+              <label class="m-choice"><input class="m-switch" type="checkbox" id="x-upper" checked><span>Uppercase</span></label>
+              <label class="m-choice"><input class="m-switch" type="checkbox" id="x-digits" checked><span>Numbers</span></label>
+              <label class="m-choice"><input class="m-switch" type="checkbox" id="x-symbols"><span>Symbols</span></label>
+            </div>
+            <div class="m-card__foot">
+              <div class="x-strength"><span class="x-meter" id="x-meter" data-level="3"><i></i><i></i><i></i><i></i></span><span id="x-strength-label"></span></div>
+              <div class="m-row">
+                <button class="m-btn" type="button" id="x-again">New password <span class="m-kbd">R</span></button>
+                <button class="m-btn m-btn--primary" type="button" data-copy="#x-pass"><svg><use href="#i-copy"></use></svg><span data-copy-label>Copy</span></button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= install -->
+        <section class="d-section" id="install">
+          <h2>Install</h2>
+          <p>Download a copy into your project, or link the CDN. A site with its own copy keeps working even if this site is down. The script is only needed for menus, dialogs, tabs, toasts, copy buttons, the pickers and the theme switch.</p>
+          <h3>Download</h3>
+          <p>One folder with the stylesheets and the script. Put it where your site serves static files, like public/, and link it from there. To update, download it again and replace the folder.</p>
+          <div class="m-row d-download">
+            <a class="m-btn" href="download/mosaddik-ui.zip" download><svg><use href="#i-download"></use></svg>Download v1.4</a>
+            <span class="m-meta">mosaddik-ui.zip · or pin this release: <a href="download/mosaddik-ui-1.4.0.zip" download>mosaddik-ui-1.4.0.zip</a></span>
+          </div>
+<pre class="d-block"><code>
+&lt;link rel="stylesheet" href="/mosaddik-ui/mosaddik.css"&gt;
+&lt;script src="/mosaddik-ui/ui.js" defer&gt;&lt;/script&gt;
+</code></pre>
+          <h3>CDN</h3>
+          <p>Always the newest fixes, with nothing to update. Anything under /v1/ only gets fixes, so it won't break a page.</p>
+<pre class="d-block"><code>
+&lt;link rel="stylesheet" href="https://ui.mosaddik.dev/v1/mosaddik.css"&gt;
+&lt;script src="https://ui.mosaddik.dev/v1/ui.js" defer&gt;&lt;/script&gt;
+</code></pre>
+          <h3>Theme without a flash</h3>
+          <p>The page follows the system theme until someone picks one. Put this in the head, before the stylesheet, so a saved choice applies before first paint.</p>
+<pre class="d-block"><code>
+&lt;script&gt;document.documentElement.classList.add("m-js");try{const t=localStorage.getItem("m-theme");if(t)document.documentElement.dataset.theme=t}catch{}&lt;/script&gt;
+
+&lt;!-- a button anywhere switches it --&gt;
+&lt;button class="m-btn m-btn--ghost m-btn--icon" data-theme-toggle aria-label="Dark theme"&gt;…&lt;/button&gt;
+</code></pre>
+          <h3>Load only what you need</h3>
+          <p>mosaddik.css imports four files. Apps that host their own fonts can skip fonts.css and load the rest in this order.</p>
+<pre class="d-block"><code>
+&lt;link rel="stylesheet" href="https://ui.mosaddik.dev/v1/tokens.css"&gt;
+&lt;link rel="stylesheet" href="https://ui.mosaddik.dev/v1/base.css"&gt;
+&lt;link rel="stylesheet" href="https://ui.mosaddik.dev/v1/components.css"&gt;
+</code></pre>
+          <h3>Icons and versions</h3>
+          <p>Icons are Lucide, drawn at 16px with a 1.75 stroke, in the color of the text next to them. Code samples on this page mark where an icon goes. Anything under /v1/ only gets fixes. A change that could break a page ships as /v2/.</p>
+          <h3>In React</h3>
+          <p>Use the same classes. Write class as className and the rest is identical.</p>
+<pre class="d-block"><code>
+&lt;button className="m-btn m-btn--primary" onClick={save}&gt;Save changes&lt;/button&gt;
+</code></pre>
+        </section>
+
+        <!-- ================================================= rules -->
+        <section class="d-section" id="rules">
+          <h2>Rules</h2>
+          <p>The kit only stays consistent if every tool follows the same few rules.</p>
+          <div class="d-rules">
+            <div class="d-rule">
+              <span class="m-tag m-tag--ok">Do</span>
+              <ul>
+                <li>One primary button per screen, in ink</li>
+                <li>Signal orange only for the single most important thing, like a record button or a selection</li>
+                <li>Sentence case on every label, with no period at the end</li>
+                <li>Name buttons by what they do: Download PNG, not Submit</li>
+                <li>Tabular numbers for sizes, times and counts</li>
+              </ul>
+            </div>
+            <div class="d-rule">
+              <span class="m-tag m-tag--bad">Don't</span>
+              <ul>
+                <li>Gradients, glows and colored shadows</li>
+                <li>Emoji as icons, or icons on every heading</li>
+                <li>Uppercase labels with wide letter spacing</li>
+                <li>Exclamation marks in interface text</li>
+                <li>Badges like New or Pro that don't reflect real state</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= color -->
+        <section class="d-section" id="color">
+          <h2>Color</h2>
+          <p>Warm paper neutrals, one accent and four colors that carry meaning. Every value has a dark twin, so switch the theme to see both.</p>
+          <h3>Surfaces and lines</h3>
+          <div class="d-grid d-grid--swatches" data-swatches="surfaces"></div>
+          <h3>Text</h3>
+          <div class="d-grid d-grid--swatches" data-swatches="text"></div>
+          <h3>Accent</h3>
+          <p>Use it on about two percent of a screen. If two things on one screen are orange, one of them is wrong.</p>
+          <div class="d-grid d-grid--swatches" data-swatches="accent"></div>
+          <h3>Meaning</h3>
+          <p>Only for state. Each has a soft version for backgrounds, like --m-ok-soft.</p>
+          <div class="d-grid d-grid--swatches" data-swatches="meaning"></div>
+        </section>
+
+        <!-- ================================================= type -->
+        <section class="d-section" id="type">
+          <h2>Type</h2>
+          <p>One family for the interface, one for Bangla and one mono for anything you compare by eye. Two weights, 400 and 500. Size and color make the hierarchy.</p>
+          <div class="d-families" style="margin-top:var(--m-s-5)">
+            <div class="d-family"><div class="d-family__glyph">Aa</div><div class="d-family__name">Schibsted Grotesk</div><div class="d-family__use">Interface and text</div></div>
+            <div class="d-family"><div class="d-family__glyph" lang="bn" style="line-height:1.1">অআক</div><div class="d-family__name">Anek Bangla</div><div class="d-family__use">Bangla text, with lang="bn"</div></div>
+            <div class="d-family"><div class="d-family__glyph m-mono" style="font-size:40px">0→1</div><div class="d-family__name">Fragment Mono</div><div class="d-family__use">Code, file sizes, counts</div></div>
+          </div>
+          <h3>Scale</h3>
+          <div class="d-type" data-type-scale style="margin-top:var(--m-s-3)"></div>
+        </section>
+
+        <!-- ================================================= space -->
+        <section class="d-section" id="space">
+          <h2>Spacing</h2>
+          <p>Every gap, padding and fixed height is a step on a 4px grid. Space inside a group is smaller than space between groups.</p>
+          <div class="d-space" data-space style="margin-top:var(--m-s-5)"></div>
+        </section>
+
+        <!-- ================================================= shape -->
+        <section class="d-section" id="shape">
+          <h2>Shape and depth</h2>
+          <p>An inner corner equals the outer corner minus the padding between them. Depth comes from hairlines and surface steps first, and shadows only for things that float.</p>
+          <div class="d-radii" style="margin-top:var(--m-s-5)">
+            <div class="d-radius"><div class="d-radius__box" style="border-top-left-radius:5px"></div><div class="d-radius__label"><b>--m-radius-sm</b>5px · tags, keycaps</div></div>
+            <div class="d-radius"><div class="d-radius__box" style="border-top-left-radius:8px"></div><div class="d-radius__label"><b>--m-radius</b>8px · buttons, fields</div></div>
+            <div class="d-radius"><div class="d-radius__box" style="border-top-left-radius:12px"></div><div class="d-radius__label"><b>--m-radius-lg</b>12px · cards</div></div>
+            <div class="d-radius"><div class="d-radius__box" style="border-top-left-radius:16px"></div><div class="d-radius__label"><b>--m-radius-xl</b>16px · dialogs</div></div>
+            <div class="d-radius"><div class="d-radius__box" style="border-top-left-radius:40px"></div><div class="d-radius__label"><b>--m-radius-full</b>switches only</div></div>
+          </div>
+          <div class="d-spec" data-nocode style="margin-top:var(--m-s-5)">
+            <div class="d-spec__preview d-spec__preview--bg" style="gap:var(--m-s-5);align-items:stretch">
+              <div class="m-card m-card__body" style="box-shadow:none;flex:1"><div class="m-label">Hairline</div><div class="m-meta">Resting cards</div></div>
+              <div class="m-card m-card__body" style="flex:1"><div class="m-label">--m-shadow-sm</div><div class="m-meta">Buttons, raised cards</div></div>
+              <div class="m-card m-card__body" style="box-shadow:var(--m-shadow-pop);border-color:transparent;flex:1"><div class="m-label">--m-shadow-pop</div><div class="m-meta">Menus, toasts</div></div>
+              <div class="m-card m-card__body" style="box-shadow:var(--m-shadow-dialog);border-color:transparent;flex:1"><div class="m-label">--m-shadow-dialog</div><div class="m-meta">Dialogs</div></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= motion -->
+        <section class="d-section" id="motion">
+          <h2>Motion</h2>
+          <p>One curve, three durations. Motion explains a change and stops. Nothing loops unless work is really happening, and everything respects reduced motion.</p>
+          <div class="d-spec" data-nocode style="margin-top:var(--m-s-5)">
+            <div class="d-spec__preview d-spec__preview--col">
+              <div class="d-motion">
+                <div class="d-motion__row"><span class="d-type__meta"><b>--m-fast</b>140ms · hover, press</span><div class="d-motion__track"><span class="d-motion__dot" style="transition-duration:var(--m-fast)"></span></div></div>
+                <div class="d-motion__row"><span class="d-type__meta"><b>--m-base</b>200ms · menus</span><div class="d-motion__track"><span class="d-motion__dot" style="transition-duration:var(--m-base)"></span></div></div>
+                <div class="d-motion__row"><span class="d-type__meta"><b>--m-slow</b>360ms · entrances</span><div class="d-motion__track"><span class="d-motion__dot" style="transition-duration:var(--m-slow)"></span></div></div>
+              </div>
+              <div><button class="m-btn m-btn--sm" type="button" data-play-motion>Play</button></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= layout -->
+        <section class="d-section" id="layout">
+          <h2>Container, stack and grid</h2>
+          <p>Three pieces lay out most pages. A container holds the page column. A stack puts things in a column with even gaps. A grid splits a row into columns, and every child takes the full width on phones.</p>
+          <h3>Container</h3>
+          <p>m-container is 1120px wide with side padding. Use --narrow (720px) for forms and reading, and --wide (1320px) for homepages and galleries. m-page does the same.</p>
+<pre class="d-block"><code>
+&lt;main class="m-container"&gt;…&lt;/main&gt;
+&lt;main class="m-container m-container--narrow"&gt;…&lt;/main&gt;
+</code></pre>
+          <h3>Stack and row</h3>
+          <p>Set the gap with --m-gap, using a space token.</p>
+          <div class="d-spec d-part">
+            <div class="d-spec__preview" style="gap:var(--m-s-10);align-items:flex-start">
+              <div class="m-stack" style="--m-gap:var(--m-s-2);width:160px">
+                <span class="d-box">One</span><span class="d-box">Two</span><span class="d-box">Three</span>
+              </div>
+              <div class="m-row" style="--m-gap:var(--m-s-2)">
+                <span class="d-box">One</span><span class="d-box">Two</span><span class="d-box">Three</span>
+              </div>
+            </div>
+          </div>
+          <h3>Grid</h3>
+          <p>Twelve columns by default; set --m-cols for fewer. A child with m-span and --m-span covers that many columns. m-grid--auto fits as many columns of at least --m-min as there is room for.</p>
+          <div class="d-spec d-part">
+            <div class="d-spec__preview d-spec__preview--col">
+              <div class="m-grid" style="--m-gap:var(--m-s-2)">
+                <span class="d-box m-span" style="--m-span:8">span 8</span>
+                <span class="d-box m-span" style="--m-span:4">span 4</span>
+                <span class="d-box m-span" style="--m-span:4">span 4</span>
+                <span class="d-box m-span" style="--m-span:4">span 4</span>
+                <span class="d-box m-span" style="--m-span:4">span 4</span>
+              </div>
+              <div class="m-grid m-grid--auto" style="--m-min:140px;--m-gap:var(--m-s-2)">
+                <span class="d-box">auto</span><span class="d-box">auto</span><span class="d-box">auto</span><span class="d-box">auto</span><span class="d-box">auto</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= button -->
+        <section class="d-section" id="button">
+          <h2>Button</h2>
+          <p>Primary is ink and appears once per screen. Secondary does everything else. Signal is for the one action a tool exists for, like Record. Ghost sits in toolbars.</p>
+
+          <div class="d-spec d-part" data-name="Variants">
+            <div class="d-spec__preview">
+              <button class="m-btn m-btn--primary" type="button">Download PNG</button>
+              <button class="m-btn" type="button">Copy image</button>
+              <button class="m-btn m-btn--signal" type="button">Start recording</button>
+              <button class="m-btn m-btn--ghost" type="button">Reset</button>
+              <button class="m-btn m-btn--danger" type="button">Delete</button>
+            </div>
+          </div>
+          <h3>Call to action</h3>
+          <p>The large size with a trailing arrow that nudges right on hover. For the one next step on a homepage or an empty screen.</p>
+          <div class="d-spec d-part">
+            <div class="d-spec__preview">
+              <a class="m-btn m-btn--primary m-btn--lg m-btn--arrow" href="#button">Get started<svg><use href="#i-arrow"></use></svg></a>
+              <a class="m-btn m-btn--lg m-btn--arrow" href="#button">See all components<svg><use href="#i-arrow"></use></svg></a>
+            </div>
+          </div>
+
+          <h3>States</h3>
+          <p>Hover with a mouse, press, or tab to a button to see these live. The grid shows each state still.</p>
+          <div class="d-spec" data-nocode>
+            <div class="d-states" style="grid-template-columns:auto repeat(6, auto)">
+              <span></span><span class="d-states__col">Default</span><span class="d-states__col">Hover</span><span class="d-states__col">Pressed</span><span class="d-states__col">Focus</span><span class="d-states__col">Disabled</span><span class="d-states__col">Loading</span>
+
+              <span class="d-states__row">Primary</span>
+              <button class="m-btn m-btn--primary" type="button">Save</button>
+              <button class="m-btn m-btn--primary is-hover" type="button">Save</button>
+              <button class="m-btn m-btn--primary is-active" type="button">Save</button>
+              <button class="m-btn m-btn--primary is-focus" type="button">Save</button>
+              <button class="m-btn m-btn--primary" type="button" disabled>Save</button>
+              <button class="m-btn m-btn--primary" type="button" aria-busy="true"><span>Save</span></button>
+
+              <span class="d-states__row">Secondary</span>
+              <button class="m-btn" type="button">Save</button>
+              <button class="m-btn is-hover" type="button">Save</button>
+              <button class="m-btn is-active" type="button">Save</button>
+              <button class="m-btn is-focus" type="button">Save</button>
+              <button class="m-btn" type="button" disabled>Save</button>
+              <button class="m-btn" type="button" aria-busy="true"><span>Save</span></button>
+
+              <span class="d-states__row">Signal</span>
+              <button class="m-btn m-btn--signal" type="button">Record</button>
+              <button class="m-btn m-btn--signal is-hover" type="button">Record</button>
+              <button class="m-btn m-btn--signal is-active" type="button">Record</button>
+              <button class="m-btn m-btn--signal is-focus" type="button">Record</button>
+              <button class="m-btn m-btn--signal" type="button" disabled>Record</button>
+              <button class="m-btn m-btn--signal" type="button" aria-busy="true"><span>Record</span></button>
+
+              <span class="d-states__row">Ghost</span>
+              <button class="m-btn m-btn--ghost" type="button">Reset</button>
+              <button class="m-btn m-btn--ghost is-hover" type="button">Reset</button>
+              <button class="m-btn m-btn--ghost is-active" type="button">Reset</button>
+              <button class="m-btn m-btn--ghost is-focus" type="button">Reset</button>
+              <button class="m-btn m-btn--ghost" type="button" disabled>Reset</button>
+              <button class="m-btn m-btn--ghost" type="button" aria-busy="true"><span>Reset</span></button>
+
+              <span class="d-states__row">Danger</span>
+              <button class="m-btn m-btn--danger" type="button">Delete</button>
+              <button class="m-btn m-btn--danger is-hover" type="button">Delete</button>
+              <button class="m-btn m-btn--danger is-active" type="button">Delete</button>
+              <button class="m-btn m-btn--danger is-focus" type="button">Delete</button>
+              <button class="m-btn m-btn--danger" type="button" disabled>Delete</button>
+              <button class="m-btn m-btn--danger" type="button" aria-busy="true"><span>Delete</span></button>
+            </div>
+          </div>
+
+          <h3>Loading</h3>
+          <p>Set aria-busy="true" while work runs. The button keeps its width, and the label stays readable to screen readers. Wrap the label in a span.</p>
+          <div class="d-spec d-part">
+            <div class="d-spec__preview">
+              <button class="m-btn m-btn--primary" type="button" data-demo="busy"><span>Save changes</span></button>
+            </div>
+          </div>
+
+          <h3>Sizes and icons</h3>
+          <p>28, 36 and 44 pixels tall. Icon-only buttons need an aria-label.</p>
+          <div class="d-spec d-part">
+            <div class="d-spec__preview">
+              <button class="m-btn m-btn--sm" type="button">Small</button>
+              <button class="m-btn" type="button">Default</button>
+              <button class="m-btn m-btn--lg" type="button">Large</button>
+              <button class="m-btn" type="button"><svg><use href="#i-download"></use></svg>Download</button>
+              <button class="m-btn m-btn--icon" type="button" aria-label="Copy link"><svg><use href="#i-link"></use></svg></button>
+              <button class="m-btn m-btn--ghost m-btn--icon" type="button" aria-label="More"><svg><use href="#i-more"></use></svg></button>
+            </div>
+          </div>
+
+          <h3>Group</h3>
+          <div class="d-spec d-part">
+            <div class="d-spec__preview">
+              <div class="m-btn-group">
+                <button class="m-btn" type="button">PNG</button>
+                <button class="m-btn" type="button">JPG</button>
+                <button class="m-btn" type="button">WebP</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= menu -->
+        <section class="d-section" id="menu">
+          <h2>Menu</h2>
+          <p>A list of actions behind a button. Uses the native popover, so Escape and clicking outside close it. Arrow keys move between items.</p>
+          <div class="d-spec">
+            <div class="d-spec__preview" style="min-height:240px;align-items:flex-start">
+              <button class="m-btn" type="button" data-menu="demo-menu" aria-haspopup="menu" aria-expanded="false"><svg><use href="#i-more"></use></svg>Actions</button>
+              <div class="m-menu" id="demo-menu" popover role="menu">
+                <button class="m-menu__item" type="button" role="menuitem"><svg><use href="#i-pencil"></use></svg>Rename<span class="m-kbd">F2</span></button>
+                <button class="m-menu__item" type="button" role="menuitem"><svg><use href="#i-copy"></use></svg>Duplicate</button>
+                <button class="m-menu__item" type="button" role="menuitem"><svg><use href="#i-download"></use></svg>Download</button>
+                <div class="m-menu__sep" role="separator"></div>
+                <button class="m-menu__item m-menu__item--danger" type="button" role="menuitem"><svg><use href="#i-trash"></use></svg>Delete</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= keycap -->
+        <section class="d-section" id="keycap">
+          <h2>Keycap</h2>
+          <p>Every shortcut is shown as a keycap, in text, inside buttons and in menus. Tools that have shortcuts show them here and nowhere else.</p>
+          <div class="d-spec">
+            <div class="d-spec__preview">
+              <span>Press <span class="m-kbd">Ctrl</span> <span class="m-kbd">V</span> to paste an image</span>
+              <button class="m-btn" type="button">Search <span class="m-kbd">/</span></button>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= tooltip -->
+        <section class="d-section" id="tooltip">
+          <h2>Tooltip</h2>
+          <p>A short name for an icon button, shown on hover after a moment and on keyboard focus at once. Add data-tip. Never put anything in it that people need to read to use the tool.</p>
+          <div class="d-spec">
+            <div class="d-spec__preview" style="padding-top:var(--m-s-12)">
+              <button class="m-btn m-btn--icon" type="button" aria-label="Copy" data-tip="Copy"><svg><use href="#i-copy"></use></svg></button>
+              <button class="m-btn m-btn--icon" type="button" aria-label="Download" data-tip="Download"><svg><use href="#i-download"></use></svg></button>
+              <button class="m-btn m-btn--icon" type="button" aria-label="Start over" data-tip="Start over"><svg><use href="#i-refresh"></use></svg></button>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= field -->
+        <section class="d-section" id="field">
+          <h2>Text field</h2>
+          <p>Every field has a visible label. Hints say what people can't guess, like a limit or a format. Errors say what's wrong and how to fix it.</p>
+
+          <div class="d-spec d-part">
+            <div class="d-spec__preview d-spec__preview--col" style="max-width:420px">
+              <div class="m-field">
+                <label class="m-label" for="f-name">File name</label>
+                <input class="m-input" id="f-name" value="invoice-2026-11">
+              </div>
+              <div class="m-field">
+                <label class="m-label" for="f-url">Website <span class="m-label__optional">optional</span></label>
+                <input class="m-input" id="f-url" type="url" placeholder="https://example.com" aria-describedby="f-url-hint">
+                <span class="m-hint" id="f-url-hint">Shown under your name on the invoice</span>
+              </div>
+              <div class="m-field">
+                <label class="m-label" for="f-width">Width</label>
+                <input class="m-input" id="f-width" value="12000" aria-invalid="true" aria-describedby="f-width-err">
+                <span class="m-error" id="f-width-err">Use a width up to 8000 px</span>
+              </div>
+            </div>
+          </div>
+
+          <h3>States</h3>
+          <div class="d-spec" data-nocode>
+            <div class="d-states" style="grid-template-columns:repeat(3, minmax(0, 1fr))">
+              <div class="m-field"><span class="d-states__col">Default</span><input class="m-input" placeholder="Search tools" aria-label="Default"></div>
+              <div class="m-field"><span class="d-states__col">Hover</span><input class="m-input is-hover" placeholder="Search tools" aria-label="Hover"></div>
+              <div class="m-field"><span class="d-states__col">Focus</span><input class="m-input is-focus" value="Compress" aria-label="Focus"></div>
+              <div class="m-field"><span class="d-states__col">Invalid</span><input class="m-input" value="12000" aria-invalid="true" aria-label="Invalid"></div>
+              <div class="m-field"><span class="d-states__col">Read only</span><input class="m-input" value="sk_live_51Hx…" readonly aria-label="Read only"></div>
+              <div class="m-field"><span class="d-states__col">Disabled</span><input class="m-input" value="Not editable" disabled aria-label="Disabled"></div>
+            </div>
+          </div>
+
+          <h3>With an icon, unit or button</h3>
+          <div class="d-spec d-part">
+            <div class="d-spec__preview d-spec__preview--col" style="max-width:420px">
+              <div class="m-input-group">
+                <span class="m-addon"><svg><use href="#i-search"></use></svg></span>
+                <input class="m-input" type="search" placeholder="Search tools" aria-label="Search tools">
+              </div>
+              <div class="m-field">
+                <label class="m-label" for="f-quality">Max size</label>
+                <div class="m-input-group">
+                  <input class="m-input" id="f-quality" inputmode="numeric" value="500">
+                  <span class="m-addon">KB</span>
+                </div>
+              </div>
+              <div class="m-field">
+                <label class="m-label" for="f-share">Share link</label>
+                <div class="m-input-group">
+                  <input class="m-input m-input--mono" id="f-share" value="https://time.mosaddik.dev/#m=Dhaka,Berlin" readonly>
+                  <button class="m-btn m-btn--sm" type="button" data-copy="#f-share"><span data-copy-label>Copy</span></button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <h3>Text area</h3>
+          <div class="d-spec d-part">
+            <div class="d-spec__preview d-spec__preview--col" style="max-width:420px">
+              <div class="m-field">
+                <label class="m-label" for="f-notes">Notes</label>
+                <textarea class="m-textarea" id="f-notes" placeholder="Payment due in 14 days"></textarea>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= native -->
+        <section class="d-section" id="native">
+          <h2>Native inputs</h2>
+          <p>The parts the browser draws inside a field get the kit's look too: the search clear button, date and time icons, the file button and autofill. Color fields open the kit's own picker, with swatches from the input's datalist and an eyedropper where the browser has one. Number fields drop the spinner arrows; the arrow keys still step.</p>
+          <div class="d-spec d-part">
+            <div class="d-spec__preview" style="display:grid;grid-template-columns:repeat(2, minmax(0, 1fr));gap:var(--m-s-5);align-items:start">
+              <div class="m-field">
+                <label class="m-label" for="n-search">Search</label>
+                <input class="m-input" id="n-search" type="search" value="compress png">
+              </div>
+              <div class="m-field">
+                <label class="m-label" for="n-number">Copies</label>
+                <input class="m-input" id="n-number" type="number" value="3" min="1" max="99">
+              </div>
+              <div class="m-field">
+                <label class="m-label" for="n-date">Due date</label>
+                <input class="m-input" id="n-date" type="date" value="2026-12-19">
+              </div>
+              <div class="m-field">
+                <label class="m-label" for="n-time">Reminder</label>
+                <input class="m-input" id="n-time" type="time" value="09:30">
+              </div>
+              <div class="m-field">
+                <label class="m-label" for="n-color">Brand color</label>
+                <div class="m-row">
+                  <input class="m-input" id="n-color" type="color" value="#c73d15" list="n-color-swatches" oninput="document.getElementById('n-color-out').textContent=this.value">
+                  <output class="m-mono m-meta" id="n-color-out" for="n-color">#c73d15</output>
+                </div>
+                <datalist id="n-color-swatches">
+                  <option value="#1f1b16"></option><option value="#5e554a"></option><option value="#c73d15"></option><option value="#d9921a"></option>
+                  <option value="#1f7a4d"></option><option value="#2a5db0"></option><option value="#b4231f"></option><option value="#efe9df"></option>
+                </datalist>
+              </div>
+              <div class="m-field">
+                <label class="m-label" for="n-file">Logo</label>
+                <input class="m-input" id="n-file" type="file" accept="image/*">
+              </div>
+            </div>
+          </div>
+          <h3>Scrollbars</h3>
+          <p>Thin warm thumbs everywhere, in both themes. Nothing to add: the base styles set them on the page.</p>
+          <div class="d-spec" data-nocode>
+            <div class="d-spec__preview">
+              <div class="m-prose" style="height:120px;overflow-y:auto;padding-right:var(--m-s-3);color:var(--m-ink-2)">
+                <p>Every tool on mosaddik.dev runs in the browser. Files never leave the device, so there is nothing to upload and nothing to wait for.</p>
+                <p>The kit keeps every tool looking like it belongs to the same family: the same type, the same warm paper, the same quiet controls.</p>
+                <p>When the browser draws something itself, like a scrollbar or a date picker, the kit nudges it toward the same look instead of leaving the platform default.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= select -->
+        <section class="d-section" id="select">
+          <h2>Select</h2>
+          <p>A real select with the kit's own list: a check on the chosen value, groups, and a soft hover. Chrome and Edge draw it natively. Elsewhere ui.js builds the same list and keeps the select in sync, so forms, labels and change events behave the same. Keyboard works as usual: arrows, Home and End, Enter, Escape, and typing a letter to jump.</p>
+          <div class="d-spec d-part">
+            <div class="d-spec__preview" style="max-width:520px;align-items:flex-start">
+              <div class="m-field" style="flex:1">
+                <label class="m-label" for="f-format">Format</label>
+                <select class="m-select" id="f-format">
+                  <option>WebP</option>
+                  <option selected>JPG</option>
+                  <option>PNG</option>
+                  <option>AVIF</option>
+                  <option disabled>HEIC</option>
+                </select>
+              </div>
+              <div class="m-field" style="flex:1">
+                <label class="m-label" for="f-tz2">Time zone</label>
+                <select class="m-select" id="f-tz2">
+                  <optgroup label="Asia">
+                    <option selected>Asia/Dhaka</option>
+                    <option>Asia/Kolkata</option>
+                    <option>Asia/Dubai</option>
+                    <option>Asia/Tokyo</option>
+                  </optgroup>
+                  <optgroup label="Europe">
+                    <option>Europe/London</option>
+                    <option>Europe/Berlin</option>
+                  </optgroup>
+                  <optgroup label="America">
+                    <option>America/New_York</option>
+                    <option>America/Los_Angeles</option>
+                  </optgroup>
+                </select>
+              </div>
+            </div>
+          </div>
+          <h3>States and sizes</h3>
+          <div class="d-spec" data-nocode>
+            <div class="d-states" style="grid-template-columns:repeat(3, minmax(0, 1fr))">
+              <div class="m-field"><span class="d-states__col">Default</span><select class="m-select" aria-label="Default"><option>PNG</option><option>JPG</option></select></div>
+              <div class="m-field"><span class="d-states__col">Hover</span><select class="m-select is-hover" aria-label="Hover"><option>PNG</option><option>JPG</option></select></div>
+              <div class="m-field"><span class="d-states__col">Focus</span><select class="m-select is-focus" aria-label="Focus"><option>PNG</option><option>JPG</option></select></div>
+              <div class="m-field"><span class="d-states__col">Invalid</span><select class="m-select" aria-invalid="true" aria-label="Invalid"><option>Choose a format</option><option>PNG</option></select></div>
+              <div class="m-field"><span class="d-states__col">Disabled</span><select class="m-select" id="f-tz" disabled aria-label="Disabled"><option>Asia/Dhaka</option></select></div>
+              <div class="m-field"><span class="d-states__col">Small</span><select class="m-select m-select--sm" aria-label="Small"><option>1x</option><option>2x</option><option>3x</option></select></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= check -->
+        <section class="d-section" id="check">
+          <h2>Checkbox and radio</h2>
+          <p>Checkboxes pick any number of things. Radios pick one. The whole label is the click target.</p>
+          <div class="d-spec d-part">
+            <div class="d-spec__preview" style="align-items:flex-start;gap:var(--m-s-12)">
+              <div class="m-stack" style="--m-gap:var(--m-s-3)">
+                <label class="m-choice"><input class="m-check" type="checkbox" checked><span>Keep metadata</span></label>
+                <label class="m-choice"><input class="m-check" type="checkbox"><span>Strip location</span></label>
+                <label class="m-choice"><input class="m-check" type="checkbox" checked disabled><span>Keep color profile</span></label>
+              </div>
+              <fieldset class="m-stack" style="--m-gap:var(--m-s-3);border:0;padding:0;margin:0">
+                <legend class="m-sr">Resize</legend>
+                <label class="m-choice"><input class="m-radio" type="radio" name="r-size" checked><span class="m-choice__text"><span>Keep size</span><span class="m-hint">4032 × 3024</span></span></label>
+                <label class="m-choice"><input class="m-radio" type="radio" name="r-size"><span class="m-choice__text"><span>Fit to 1920 wide</span><span class="m-hint">1920 × 1440</span></span></label>
+                <label class="m-choice"><input class="m-radio" type="radio" name="r-size" disabled><span>Custom</span></label>
+              </fieldset>
+            </div>
+          </div>
+          <h3>States</h3>
+          <div class="d-spec" data-nocode>
+            <div class="d-states" style="grid-template-columns:auto repeat(6, auto);justify-items:start">
+              <span></span><span class="d-states__col">Off</span><span class="d-states__col">Hover</span><span class="d-states__col">Focus</span><span class="d-states__col">On</span><span class="d-states__col">Mixed</span><span class="d-states__col">Disabled</span>
+              <span class="d-states__row">Checkbox</span>
+              <input class="m-check" type="checkbox" aria-label="Off"><input class="m-check is-hover" type="checkbox" aria-label="Hover"><input class="m-check is-focus" type="checkbox" aria-label="Focus"><input class="m-check" type="checkbox" checked aria-label="On"><input class="m-check" type="checkbox" data-indeterminate aria-label="Mixed"><input class="m-check" type="checkbox" checked disabled aria-label="Disabled">
+              <span class="d-states__row">Radio</span>
+              <input class="m-radio" type="radio" aria-label="Off"><input class="m-radio is-hover" type="radio" aria-label="Hover"><input class="m-radio is-focus" type="radio" aria-label="Focus"><input class="m-radio" type="radio" checked aria-label="On" name="r-demo"><span></span><input class="m-radio" type="radio" disabled aria-label="Disabled">
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= switch -->
+        <section class="d-section" id="switch">
+          <h2>Switch</h2>
+          <p>For a setting that applies the moment it changes. If the change waits for a Save button, use a checkbox.</p>
+          <div class="d-spec">
+            <div class="d-spec__preview d-spec__preview--col" style="max-width:360px">
+              <label class="m-choice" style="justify-content:space-between;flex-direction:row-reverse"><input class="m-switch" type="checkbox" role="switch" checked><span>Remove silences</span></label>
+              <label class="m-choice" style="justify-content:space-between;flex-direction:row-reverse"><input class="m-switch" type="checkbox" role="switch"><span>Show cursor</span></label>
+              <label class="m-choice" style="justify-content:space-between;flex-direction:row-reverse"><input class="m-switch" type="checkbox" role="switch" disabled><span>Camera bubble</span></label>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= segmented -->
+        <section class="d-section" id="segmented">
+          <h2>Segmented control</h2>
+          <p>Two to five options where one is always on, like a format or a view. Built from radios, so arrow keys work.</p>
+          <div class="d-spec">
+            <div class="d-spec__preview">
+              <div class="m-segmented" role="radiogroup" aria-label="Output format">
+                <input type="radio" name="seg-fmt" id="seg-png" checked><label for="seg-png">PNG</label>
+                <input type="radio" name="seg-fmt" id="seg-jpg"><label for="seg-jpg">JPG</label>
+                <input type="radio" name="seg-fmt" id="seg-webp"><label for="seg-webp">WebP</label>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= range -->
+        <section class="d-section" id="range">
+          <h2>Slider</h2>
+          <p>Always show the current value next to the label. ui.js paints the filled part as the value changes.</p>
+          <div class="d-spec">
+            <div class="d-spec__preview d-spec__preview--col" style="max-width:360px">
+              <div class="m-field">
+                <div class="m-row m-row--between"><label class="m-label" for="r-q">Quality</label><output class="m-mono" for="r-q" id="r-q-out">82</output></div>
+                <input class="m-range" id="r-q" type="range" min="10" max="100" value="82" oninput="document.getElementById('r-q-out').textContent=this.value">
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= drop -->
+        <section class="d-section" id="drop">
+          <h2>Dropzone</h2>
+          <p>The first thing most tools show. Click, drop or paste. It lights up while a file is dragged over it.</p>
+          <div class="d-spec">
+            <div class="d-spec__preview d-spec__preview--col">
+              <label class="m-drop">
+                <svg><use href="#i-upload"></use></svg>
+                <span class="m-drop__title">Drop images here or click to choose</span>
+                <span class="m-hint">JPG, PNG, WebP or HEIC, up to 50 MB each</span>
+                <input type="file" id="demo-drop-input" accept="image/*" multiple>
+              </label>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= combobox -->
+        <section class="d-section" id="combobox">
+          <h2>Combobox</h2>
+          <p>A text field that suggests values as you type, and still accepts anything. Point it at a datalist; ui.js swaps the browser's list for the kit's, with the match in bold. Arrows move, Enter picks, Escape closes. For a fixed set of choices, use a select.</p>
+          <div class="d-spec">
+            <div class="d-spec__preview d-spec__preview--col" style="max-width:320px">
+              <div class="m-field">
+                <label class="m-label" for="demo-city">City</label>
+                <input class="m-input m-combobox" id="demo-city" list="demo-cities" placeholder="Start typing">
+                <datalist id="demo-cities">
+                  <option value="Barishal"><option value="Chattogram"><option value="Cumilla"><option value="Dhaka"><option value="Khulna"><option value="Mymensingh"><option value="Rajshahi"><option value="Rangpur"><option value="Sylhet">
+                </datalist>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= tags input -->
+        <section class="d-section" id="tags-input">
+          <h2>Tags input</h2>
+          <p>Several short values in one field. Enter or a comma adds one, Backspace in the empty field removes the last, and pasting a comma list adds them all. The hidden input holds the list, comma separated, so a form sends it as is. data-max caps the count.</p>
+          <div class="d-spec">
+            <div class="d-spec__preview d-spec__preview--col" style="max-width:420px">
+              <div class="m-field">
+                <span class="m-label" id="demo-tags-label">Keywords</span>
+                <div class="m-tags-input">
+                  <input class="m-tags-input__field" placeholder="Add a keyword" aria-labelledby="demo-tags-label">
+                  <input type="hidden" name="keywords" value="invoice,bangla,pdf">
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= number stepper -->
+        <section class="d-section" id="number">
+          <h2>Number stepper</h2>
+          <p>A number with buttons on each side. min, max and step come from the input, and a button turns off at the limit. Hold a button to keep counting.</p>
+          <div class="d-spec">
+            <div class="d-spec__preview">
+              <div class="m-field">
+                <span class="m-label" id="demo-qty-label">Copies</span>
+                <div class="m-number">
+                  <button class="m-number__btn" type="button" data-step="-1" aria-label="Fewer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M5 12h14"/></svg></button>
+                  <input class="m-number__input" type="number" value="2" min="1" max="99" aria-labelledby="demo-qty-label">
+                  <button class="m-number__btn" type="button" data-step="1" aria-label="More"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M5 12h14M12 5v14"/></svg></button>
+                </div>
+              </div>
+              <div class="m-field">
+                <span class="m-label" id="demo-q2-label">Quality, in steps of 5</span>
+                <div class="m-number m-number--sm">
+                  <button class="m-number__btn" type="button" data-step="-1" aria-label="Lower"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M5 12h14"/></svg></button>
+                  <input class="m-number__input" type="number" value="80" min="5" max="100" step="5" aria-labelledby="demo-q2-label">
+                  <button class="m-number__btn" type="button" data-step="1" aria-label="Higher"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M5 12h14M12 5v14"/></svg></button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= otp -->
+        <section class="d-section" id="otp">
+          <h2>One-time code</h2>
+          <p>Boxes for a sign-in code. It is one real input with maxlength, so paste, SMS autofill and screen readers just work; ui.js draws the boxes. data-split="3" adds a gap. When every box is filled the boxes turn green and the wrapper fires m:complete with the code.</p>
+          <div class="d-spec">
+            <div class="d-spec__preview d-spec__preview--col">
+              <div class="m-field">
+                <label class="m-label" for="demo-otp">Code from your email</label>
+                <div class="m-otp" data-split="3">
+                  <input class="m-otp__field" id="demo-otp" maxlength="6" inputmode="numeric" autocomplete="one-time-code">
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= rating -->
+        <section class="d-section" id="rating">
+          <h2>Rating</h2>
+          <p>To ask for a rating, use radios in a fieldset, five first: the stars light up to the one under the pointer and arrow keys work. To show one, use m-stars with --m-value; halves work.</p>
+          <div class="d-spec d-part">
+            <div class="d-spec__preview">
+              <fieldset class="m-rating">
+                <legend class="m-sr">Rate this tool</legend>
+                <input type="radio" name="demo-rate" id="demo-rate-5" value="5"><label for="demo-rate-5" aria-label="5 stars"></label>
+                <input type="radio" name="demo-rate" id="demo-rate-4" value="4" checked><label for="demo-rate-4" aria-label="4 stars"></label>
+                <input type="radio" name="demo-rate" id="demo-rate-3" value="3"><label for="demo-rate-3" aria-label="3 stars"></label>
+                <input type="radio" name="demo-rate" id="demo-rate-2" value="2"><label for="demo-rate-2" aria-label="2 stars"></label>
+                <input type="radio" name="demo-rate" id="demo-rate-1" value="1"><label for="demo-rate-1" aria-label="1 star"></label>
+              </fieldset>
+            </div>
+          </div>
+          <div class="d-spec d-part">
+            <div class="d-spec__preview">
+              <span class="m-row" style="--m-gap:var(--m-s-2)"><span class="m-stars" style="--m-value:4.5" role="img" aria-label="4.5 out of 5"></span><span class="m-meta">4.5 · 1,204 ratings</span></span>
+              <span class="m-stars m-stars--lg" style="--m-value:3" role="img" aria-label="3 out of 5"></span>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= card -->
+        <section class="d-section" id="card">
+          <h2>Card</h2>
+          <p>A surface for one group of things. Head, media and foot are optional. A card that is a link gets a stronger border on hover and never moves.</p>
+          <div class="d-spec">
+            <div class="d-spec__preview d-spec__preview--bg" style="align-items:stretch">
+              <div class="m-card" style="flex:1 1 320px">
+                <div class="m-card__head"><span class="m-card__title">Export</span></div>
+                <div class="m-card__body m-stack">
+                  <div class="m-field">
+                    <label class="m-label" for="c-name">File name</label>
+                    <input class="m-input" id="c-name" value="screenshot-framed">
+                  </div>
+                </div>
+                <div class="m-card__foot">
+                  <button class="m-btn" type="button">Cancel</button>
+                  <button class="m-btn m-btn--primary" type="button">Export</button>
+                </div>
+              </div>
+              <article class="m-card" style="flex:1 1 220px">
+                <img class="m-card__media" src="site/media/art-grove.svg" alt="Three green pine shapes">
+                <div class="m-card__body m-stack" style="--m-gap:var(--m-s-1)">
+                  <span class="m-card__title">Grove wallpaper</span>
+                  <span class="m-meta">SVG · 4 KB</span>
+                </div>
+              </article>
+              <a class="m-card m-card__body" href="#card" style="flex:1 1 220px">
+                <div class="m-stack" style="--m-gap:var(--m-s-1)">
+                  <span class="m-card__title">Image compressor</span>
+                  <span class="m-meta">Shrink JPG, PNG and WebP in the browser</span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= stage -->
+        <section class="d-section" id="stage">
+          <h2>Stage</h2>
+          <p>Where a tool shows its result. The checkerboard shows transparency. The meta label holds the facts about the result, in mono.</p>
+          <div class="d-spec">
+            <div class="d-spec__preview d-spec__preview--col">
+              <div class="m-stage">
+                <svg width="168" height="168" viewBox="0 0 24 24" fill="none" stroke="var(--m-ink)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" fill="var(--m-surface)"/></svg>
+                <span class="m-stage__meta">512 × 512 · PNG · 4.1 KB</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= video -->
+        <section class="d-section" id="video">
+          <h2>Video player</h2>
+          <p>A real video element with the kit's controls: play, a seek bar, time, mute and full screen. It fills the width it's given and keeps its shape. The controls hide while it plays and come back on movement. Keys: Space or K plays, arrows skip 5 seconds, M mutes, F goes full screen. Keep the controls attribute; it's what shows without ui.js.</p>
+          <div class="d-spec">
+            <div class="d-spec__preview d-spec__preview--col">
+              <div class="m-video">
+                <video src="site/media/demo-video.mp4" poster="site/media/demo-poster.jpg" controls aria-label="Big Buck Bunny, a 15-second clip"></video>
+              </div>
+              <p class="m-meta" data-docs-skip>Clip from <a href="https://peach.blender.org">Big Buck Bunny</a> © Blender Foundation, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</p>
+            </div>
+          </div>
+          <h3>Thumbnail and shape</h3>
+          <p>Set poster to any image and it shows until play is pressed. The frame is 16:9; set --m-ratio for another shape, like 1 or 4 / 5 for social clips. Add m-video--cover to fill the frame and crop the edges instead of showing bars.</p>
+          <div class="d-spec d-part">
+            <div class="d-spec__preview" style="align-items:flex-start;gap:var(--m-s-5)">
+              <div class="m-video m-video--cover" style="--m-ratio:1;max-width:280px">
+                <video src="site/media/demo-video.mp4" poster="site/media/art-night.svg" controls aria-label="Big Buck Bunny, square"></video>
+              </div>
+              <div class="m-video m-video--cover" style="--m-ratio:4 / 5;max-width:240px">
+                <video src="site/media/demo-video.mp4" poster="site/media/demo-poster.jpg" controls aria-label="Big Buck Bunny, portrait"></video>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= audio -->
+        <section class="d-section" id="audio">
+          <h2>Audio player</h2>
+          <p>Cover, title, and the kit's controls with 10-second skips. Leave out the cover for a compact player.</p>
+          <div class="d-spec">
+            <div class="d-spec__preview d-spec__preview--col" style="max-width:480px">
+              <div class="m-audio">
+                <img class="m-audio__cover" src="site/media/art-dunes.svg" alt="">
+                <div class="m-audio__main">
+                  <div class="m-audio__head"><span class="m-audio__title">Warm room tone</span><span class="m-audio__meta">Demo · 24 seconds</span></div>
+                  <audio src="site/media/demo-audio.m4a" controls preload="metadata"></audio>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= file -->
+        <section class="d-section" id="file">
+          <h2>File row</h2>
+          <p>One file in a list, with its size before and after, progress while it works and actions when it's done.</p>
+          <div class="d-spec">
+            <div class="d-spec__preview d-spec__preview--col">
+              <div class="m-file">
+                <span class="m-file__thumb" style="display:grid;place-items:center;color:var(--m-ink-3)"><svg width="18" height="18" stroke-width="1.5"><use href="#i-image"></use></svg></span>
+                <div class="m-file__body">
+                  <span class="m-file__name">photo-0412.jpg</span>
+                  <span class="m-file__meta">2.4 MB → 182 KB · <span class="is-good">−92%</span></span>
+                </div>
+                <button class="m-btn m-btn--sm" type="button"><svg><use href="#i-download"></use></svg>Download</button>
+                <button class="m-btn m-btn--ghost m-btn--sm m-btn--icon" type="button" aria-label="Remove"><svg><use href="#i-x"></use></svg></button>
+              </div>
+              <div class="m-file">
+                <span class="m-file__thumb" style="display:grid;place-items:center;color:var(--m-ink-3)"><svg width="18" height="18" stroke-width="1.5"><use href="#i-image"></use></svg></span>
+                <div class="m-file__body">
+                  <span class="m-file__name">team-offsite-wide.png</span>
+                  <span class="m-file__meta">6.8 MB · compressing</span>
+                  <progress class="m-progress" value="64" max="100" aria-label="Compressing team-offsite-wide.png"></progress>
+                </div>
+                <button class="m-btn m-btn--ghost m-btn--sm m-btn--icon" type="button" aria-label="Cancel"><svg><use href="#i-x"></use></svg></button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= table -->
+        <section class="d-section" id="table">
+          <h2>Table</h2>
+          <p>Numbers align right in mono. Rows are 44 pixels tall. A selected row takes the soft accent.</p>
+          <div class="d-spec">
+            <div class="d-spec__preview d-spec__preview--col d-spec__preview--bg">
+              <div class="m-table-wrap">
+                <table class="m-table">
+                  <thead><tr><th>Item</th><th>Qty</th><th class="is-num">Rate</th><th class="is-num">Amount</th></tr></thead>
+                  <tbody>
+                    <tr><td>Landing page design</td><td class="is-muted">1</td><td class="is-num">৳ 18,000</td><td class="is-num">৳ 18,000</td></tr>
+                    <tr aria-selected="true"><td>Product photos, edited</td><td class="is-muted">24</td><td class="is-num">৳ 450</td><td class="is-num">৳ 10,800</td></tr>
+                    <tr><td>Hosting, 12 months</td><td class="is-muted">1</td><td class="is-num">৳ 6,500</td><td class="is-num">৳ 6,500</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+          <h3>Sort, select and bulk actions</h3>
+          <p>Put a m-table__sort button in a heading. With data-sortable on the table, ui.js reorders the rows (a cell's data-value wins over its text); either way it sets aria-sort and fires m:sort, so an app can sort on the server instead. Checkboxes with data-select-all and data-select-row pick rows, and a m-bulkbar with data-bulk-for set to the table's id shows while any are picked. m-table-wrap--sticky keeps the head in view inside a box of --m-height.</p>
+          <div class="d-spec">
+            <div class="d-spec__preview d-spec__preview--col d-spec__preview--bg">
+              <div class="m-bulkbar" data-bulk-for="demo-files" hidden>
+                <span class="m-bulkbar__count"><span data-bulk-count>0</span> selected</span>
+                <button class="m-btn m-btn--sm" type="button"><svg><use href="#i-download"></use></svg>Download</button>
+                <button class="m-btn m-btn--sm" type="button"><svg><use href="#i-trash"></use></svg>Delete</button>
+              </div>
+              <div class="m-table-wrap m-table-wrap--sticky" style="--m-height:260px">
+                <table class="m-table" id="demo-files" data-sortable>
+                  <thead>
+                    <tr>
+                      <th class="is-check"><input class="m-check" type="checkbox" data-select-all aria-label="Select all files"></th>
+                      <th aria-sort="ascending"><button class="m-table__sort" type="button">Name</button></th>
+                      <th><button class="m-table__sort" type="button">Added</button></th>
+                      <th class="is-num"><button class="m-table__sort" type="button">Size</button></th>
+                      <th class="is-actions"><span class="m-sr">Actions</span></th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><td class="is-check"><input class="m-check" type="checkbox" data-select-row aria-label="Select brochure.pdf"></td><td>brochure.pdf</td><td class="is-muted" data-value="2026-11-02">2 Nov</td><td class="is-num" data-value="2400000">2.4 MB</td><td class="is-actions"><button class="m-btn m-btn--ghost m-btn--icon m-btn--sm" type="button" aria-label="More for brochure.pdf"><svg><use href="#i-more"></use></svg></button></td></tr>
+                    <tr><td class="is-check"><input class="m-check" type="checkbox" data-select-row aria-label="Select cover.png"></td><td>cover.png</td><td class="is-muted" data-value="2026-11-28">28 Nov</td><td class="is-num" data-value="860000">860 KB</td><td class="is-actions"><button class="m-btn m-btn--ghost m-btn--icon m-btn--sm" type="button" aria-label="More for cover.png"><svg><use href="#i-more"></use></svg></button></td></tr>
+                    <tr><td class="is-check"><input class="m-check" type="checkbox" data-select-row aria-label="Select invoice-0412.pdf"></td><td>invoice-0412.pdf</td><td class="is-muted" data-value="2026-12-04">4 Dec</td><td class="is-num" data-value="120000">120 KB</td><td class="is-actions"><button class="m-btn m-btn--ghost m-btn--icon m-btn--sm" type="button" aria-label="More for invoice-0412.pdf"><svg><use href="#i-more"></use></svg></button></td></tr>
+                    <tr><td class="is-check"><input class="m-check" type="checkbox" data-select-row aria-label="Select team-photo.jpg"></td><td>team-photo.jpg</td><td class="is-muted" data-value="2026-10-15">15 Oct</td><td class="is-num" data-value="5100000">5.1 MB</td><td class="is-actions"><button class="m-btn m-btn--ghost m-btn--icon m-btn--sm" type="button" aria-label="More for team-photo.jpg"><svg><use href="#i-more"></use></svg></button></td></tr>
+                    <tr><td class="is-check"><input class="m-check" type="checkbox" data-select-row aria-label="Select voice-note.m4a"></td><td>voice-note.m4a</td><td class="is-muted" data-value="2026-12-01">1 Dec</td><td class="is-num" data-value="3300000">3.3 MB</td><td class="is-actions"><button class="m-btn m-btn--ghost m-btn--icon m-btn--sm" type="button" aria-label="More for voice-note.m4a"><svg><use href="#i-more"></use></svg></button></td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+          <h3>Empty and loading rows</h3>
+          <p>When filters leave nothing, keep the head and show one m-table__empty row that says why. While rows load, fill cells with skeletons of the right width.</p>
+          <div class="d-spec">
+            <div class="d-spec__preview d-spec__preview--col d-spec__preview--bg">
+              <div class="m-table-wrap">
+                <table class="m-table">
+                  <thead><tr><th>Customer</th><th>Status</th><th class="is-num">Total</th></tr></thead>
+                  <tbody>
+                    <tr aria-hidden="true"><td><span class="m-skeleton" style="width:60%"></span></td><td><span class="m-skeleton" style="width:56px"></span></td><td><span class="m-skeleton" style="width:64px;margin-left:auto"></span></td></tr>
+                    <tr aria-hidden="true"><td><span class="m-skeleton" style="width:45%"></span></td><td><span class="m-skeleton" style="width:56px"></span></td><td><span class="m-skeleton" style="width:48px;margin-left:auto"></span></td></tr>
+                    <tr class="m-table__empty"><td colspan="3">No orders match “refunded this week”.</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= image list -->
+        <section class="d-section" id="image-list">
+          <h2>Image list</h2>
+          <p>A grid of pictures with optional captions. Square by default; set --m-ratio for another shape. The masonry version keeps each picture's own height, and the overlay version lays the caption over the picture.</p>
+          <div class="d-spec d-part">
+            <div class="d-spec__preview d-spec__preview--col">
+              <ul class="m-image-list" style="--m-min:150px">
+                <li class="m-image-list__item"><img src="site/media/art-dunes.svg" alt="Orange dunes under a gold sun"><div class="m-image-list__caption"><span>Dunes</span><span class="m-meta">1920 × 1600</span></div></li>
+                <li class="m-image-list__item"><img src="site/media/art-tide.svg" alt="Blue waves under a pale moon"><div class="m-image-list__caption"><span>Tide</span><span class="m-meta">1920 × 1600</span></div></li>
+                <li class="m-image-list__item"><img src="site/media/art-grove.svg" alt="Three green pine shapes"><div class="m-image-list__caption"><span>Grove</span><span class="m-meta">1920 × 1600</span></div></li>
+                <li class="m-image-list__item"><img src="site/media/art-ember.svg" alt="Glowing orange rings"><div class="m-image-list__caption"><span>Ember</span><span class="m-meta">1920 × 1600</span></div></li>
+              </ul>
+            </div>
+          </div>
+          <div class="d-spec d-part">
+            <div class="d-spec__preview d-spec__preview--col">
+              <ul class="m-image-list m-image-list--overlay" style="--m-min:200px;--m-ratio:4/3">
+                <li class="m-image-list__item"><img src="site/media/art-night.svg" alt="A crescent moon over dark hills"><div class="m-image-list__caption"><span>Night</span><span class="m-meta">Added today</span></div></li>
+                <li class="m-image-list__item"><img src="site/media/art-blocks.svg" alt="Blocks of ink, orange and gold"><div class="m-image-list__caption"><span>Blocks</span><span class="m-meta">Added yesterday</span></div></li>
+                <li class="m-image-list__item"><img src="site/media/art-tide.svg" alt="Blue waves under a pale moon"><div class="m-image-list__caption"><span>Tide</span><span class="m-meta">Added Monday</span></div></li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= timeline -->
+        <section class="d-section" id="timeline">
+          <h2>Timeline</h2>
+          <p>Steps or events in order. Done steps fill with ink, the current one rings in the accent, and the rest stay open.</p>
+          <div class="d-spec">
+            <div class="d-spec__preview d-spec__preview--col" style="max-width:420px">
+              <ol class="m-timeline">
+                <li class="m-timeline__item" data-state="done"><span class="m-timeline__time">10:02</span><span class="m-timeline__title">Files uploaded</span><p class="m-timeline__body">12 images, 48 MB</p></li>
+                <li class="m-timeline__item" data-state="done"><span class="m-timeline__time">10:03</span><span class="m-timeline__title">Compressed</span><p class="m-timeline__body">Saved 41 MB, 85% smaller</p></li>
+                <li class="m-timeline__item" data-state="current"><span class="m-timeline__time">10:04</span><span class="m-timeline__title">Packing the zip</span></li>
+                <li class="m-timeline__item"><span class="m-timeline__time">Next</span><span class="m-timeline__title">Ready to download</span></li>
+              </ol>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= tag -->
+        <section class="d-section" id="tag">
+          <h2>Tag and status</h2>
+          <p>Tags label a thing with a fact. A status dot only appears when it's bound to real, current state.</p>
+          <div class="d-spec d-part">
+            <div class="d-spec__preview">
+              <span class="m-tag">Draft</span>
+              <span class="m-tag m-tag--ok">Paid</span>
+              <span class="m-tag m-tag--warn">Due in 3 days</span>
+              <span class="m-tag m-tag--bad">Overdue</span>
+              <span class="m-tag m-tag--info">Shared</span>
+              <span class="m-tag m-tag--outline">Bangla<button class="m-tag__x" type="button" aria-label="Remove Bangla"><svg><use href="#i-x"></use></svg></button></span>
+            </div>
+          </div>
+          <div class="d-spec d-part">
+            <div class="d-spec__preview" style="gap:var(--m-s-6)">
+              <span class="m-status m-status--live">Recording</span>
+              <span class="m-status m-status--ok">Synced</span>
+              <span class="m-status m-status--warn">Offline, saving locally</span>
+              <span class="m-status">Idle</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= avatar -->
+        <section class="d-section" id="avatar">
+          <h2>Avatar</h2>
+          <p>A picture or initials in a circle. Four sizes, a square version for teams and apps, a status dot from data-status, and groups that overlap.</p>
+          <div class="d-spec">
+            <div class="d-spec__preview" style="gap:var(--m-s-6)">
+              <span class="m-avatar m-avatar--sm">MB</span>
+              <span class="m-avatar">MB</span>
+              <span class="m-avatar m-avatar--lg m-avatar--signal">MB</span>
+              <span class="m-avatar m-avatar--xl m-avatar--ink" data-status="online">MB</span>
+              <span class="m-avatar m-avatar--lg m-avatar--square"><img src="site/media/art-ember.svg" alt="Ember Studio"></span>
+              <span class="m-avatar-group">
+                <span class="m-avatar m-avatar--signal">MB</span><span class="m-avatar m-avatar--ink">MB</span><span class="m-avatar">MB</span><span class="m-avatar">+4</span>
+              </span>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= tabs -->
+        <section class="d-section" id="tabs">
+          <h2>Tabs</h2>
+          <p>Switch between views of the same thing. Arrow keys move between tabs, and with ui.js one indicator slides to the chosen tab.</p>
+          <div class="d-spec">
+            <div class="d-spec__preview d-spec__preview--col">
+              <div>
+                <div class="m-tabs" role="tablist" aria-label="Output">
+                  <button class="m-tab" role="tab" aria-selected="true" aria-controls="tp-1" id="t-1" type="button">Preview</button>
+                  <button class="m-tab" role="tab" aria-selected="false" aria-controls="tp-2" id="t-2" type="button">HTML</button>
+                  <button class="m-tab" role="tab" aria-selected="false" aria-controls="tp-3" id="t-3" type="button">Files <span class="m-count">3</span></button>
+                </div>
+                <div class="m-tabpanel" role="tabpanel" id="tp-1" aria-labelledby="t-1" tabindex="0"><p class="m-muted">The rendered README, as GitHub shows it.</p></div>
+                <div class="m-tabpanel" role="tabpanel" id="tp-2" aria-labelledby="t-2" tabindex="0" hidden><p class="m-muted">The HTML source, ready to paste.</p></div>
+                <div class="m-tabpanel" role="tabpanel" id="tp-3" aria-labelledby="t-3" tabindex="0" hidden><p class="m-muted">README.md, LICENSE and CONTRIBUTING.md.</p></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= pagination -->
+        <section class="d-section" id="pagination">
+          <h2>Pagination</h2>
+          <p>Links between pages of a list. The current page is filled with ink and marked aria-current. Use links when each page has its own address, buttons when it doesn't.</p>
+          <div class="d-spec">
+            <div class="d-spec__preview d-spec__preview--col">
+              <nav class="m-pagination" aria-label="Pages">
+                <span class="m-pagination__info">41–60 of 312</span>
+                <a class="m-pagination__item" href="#pagination" aria-label="Previous page"><svg><use href="#i-chevron-left"></use></svg></a>
+                <a class="m-pagination__item" href="#pagination">1</a>
+                <span class="m-pagination__gap">…</span>
+                <a class="m-pagination__item" href="#pagination">2</a>
+                <a class="m-pagination__item" href="#pagination" aria-current="page">3</a>
+                <a class="m-pagination__item" href="#pagination">4</a>
+                <span class="m-pagination__gap">…</span>
+                <a class="m-pagination__item" href="#pagination">16</a>
+                <a class="m-pagination__item" href="#pagination" aria-label="Next page"><svg><use href="#i-chevron-right"></use></svg></a>
+              </nav>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= details -->
+        <section class="d-section" id="details">
+          <h2>Accordion</h2>
+          <p>Questions and answers at the bottom of a tool page. Native details, so it works without the script. In browsers that can animate to auto height it opens and closes smoothly.</p>
+          <div class="d-spec">
+            <div class="d-spec__preview d-spec__preview--col">
+              <div>
+                <details class="m-details" open>
+                  <summary>Are my files uploaded anywhere?</summary>
+                  <div class="m-details__body">No. Everything runs in your browser and the files never leave your device.</div>
+                </details>
+                <details class="m-details">
+                  <summary>Is there a size limit?</summary>
+                  <div class="m-details__body">Up to 50 MB per image. Larger files may work but can be slow on phones.</div>
+                </details>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= progress -->
+        <section class="d-section" id="progress">
+          <h2>Progress and loading</h2>
+          <p>Show a bar with a value when you know how far along the work is. Without a value it travels. Spinners are for short waits inside a control. Skeletons hold the shape of content that is about to load; a light band sweeps across them, and holds still under reduced motion.</p>
+          <div class="d-spec d-part">
+            <div class="d-spec__preview d-spec__preview--col" style="max-width:420px">
+              <div class="m-field">
+                <div class="m-row m-row--between"><span class="m-label">Exporting MP4</span><span class="m-mono m-meta" id="demo-progress-label">40%</span></div>
+                <progress class="m-progress" id="demo-progress" value="40" max="100" aria-label="Exporting MP4"></progress>
+              </div>
+              <div class="m-field">
+                <span class="m-label">Loading model</span>
+                <progress class="m-progress" aria-label="Loading model"></progress>
+              </div>
+              <div class="m-row" data-docs-skip><button class="m-btn m-btn--sm" type="button" data-demo="progress">Run</button></div>
+            </div>
+          </div>
+          <h3>Meter</h3>
+          <p>For an amount with good and bad ranges, like storage used. Set low, high and optimum, and the bar turns green, amber or red on its own.</p>
+          <div class="d-spec d-part">
+            <div class="d-spec__preview d-spec__preview--col" style="max-width:420px">
+              <div class="m-field">
+                <div class="m-row m-row--between"><span class="m-label">Drive</span><span class="m-mono m-meta">3.1 of 10 GB</span></div>
+                <meter class="m-meter" value="3.1" min="0" max="10" low="7" high="9" optimum="0" aria-label="Drive used"></meter>
+              </div>
+              <div class="m-field">
+                <div class="m-row m-row--between"><span class="m-label">Photos</span><span class="m-mono m-meta">7.6 of 10 GB</span></div>
+                <meter class="m-meter" value="7.6" min="0" max="10" low="7" high="9" optimum="0" aria-label="Photos used"></meter>
+              </div>
+              <div class="m-field">
+                <div class="m-row m-row--between"><span class="m-label">Backups</span><span class="m-mono m-meta">9.6 of 10 GB</span></div>
+                <meter class="m-meter" value="9.6" min="0" max="10" low="7" high="9" optimum="0" aria-label="Backups used"></meter>
+              </div>
+            </div>
+          </div>
+          <div class="d-spec d-part">
+            <div class="d-spec__preview" style="gap:var(--m-s-8)">
+              <span class="m-row"><span class="m-spinner"></span><span class="m-muted">Reading text</span></span>
+              <span class="m-spinner m-spinner--lg" role="status" aria-label="Loading"></span>
+              <div class="m-row" style="--m-gap:var(--m-s-3);width:260px;flex-wrap:nowrap" aria-hidden="true">
+                <span class="m-skeleton m-skeleton--circle"></span>
+                <div class="m-stack" style="--m-gap:var(--m-s-2);flex:1"><span class="m-skeleton m-skeleton--title"></span><span class="m-skeleton" style="width:80%"></span></div>
+              </div>
+              <span class="m-skeleton m-skeleton--block" style="width:200px;--m-size:96px" aria-hidden="true"></span>
+              <div class="m-stack" style="--m-gap:var(--m-s-2);width:220px" aria-hidden="true">
+                <span class="m-skeleton" style="width:60%"></span>
+                <span class="m-skeleton"></span>
+                <span class="m-skeleton" style="width:80%"></span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= notice -->
+        <section class="d-section" id="notice">
+          <h2>Notice</h2>
+          <p>A message that stays on the page until the situation changes. For a message about something that just happened, use a toast.</p>
+          <div class="d-spec">
+            <div class="d-spec__preview d-spec__preview--col">
+              <div class="m-notice m-notice--info" role="status">
+                <svg><use href="#i-info"></use></svg>
+                <div class="m-notice__body"><p>The first run downloads a 40 MB model. After that it works offline.</p></div>
+              </div>
+              <div class="m-notice m-notice--warn" role="status">
+                <svg><use href="#i-alert"></use></svg>
+                <div class="m-notice__body">
+                  <span class="m-notice__title">Safari can't record system audio</span>
+                  <p>Your microphone will still be recorded. Use Chrome or Edge to include sound from other tabs.</p>
+                </div>
+              </div>
+              <div class="m-notice m-notice--bad" role="alert">
+                <svg><use href="#i-error"></use></svg>
+                <div class="m-notice__body"><p>This file isn't a valid PDF. Try exporting it again from the app that made it.</p></div>
+              </div>
+              <div class="m-notice m-notice--ok" role="status">
+                <svg><use href="#i-ok"></use></svg>
+                <div class="m-notice__body"><p>All 12 images are ready.</p></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= toast -->
+        <section class="d-section" id="toast">
+          <h2>Toast</h2>
+          <p>A short note about something that just happened. It leaves on its own and waits while hovered. Errors stay longer and can offer a way out. Pass place: "center" for a snackbar at the bottom center. Several toasts stack into one pile and fan out on hover.</p>
+          <div class="d-spec" data-nocode>
+            <div class="d-spec__preview">
+              <button class="m-btn" type="button" data-demo="toast">Plain</button>
+              <button class="m-btn" type="button" data-demo="toast-ok">Done</button>
+              <button class="m-btn" type="button" data-demo="toast-bad">Failed</button>
+              <button class="m-btn" type="button" data-demo="toast-undo">With undo</button>
+              <button class="m-btn" type="button" data-demo="snackbar">Snackbar</button>
+            </div>
+          </div>
+<pre class="d-block"><code>
+mui.toast("Link copied")
+mui.toast("photo-0412.jpg compressed to 182 KB", { tone: "ok" })
+mui.toast("Upload failed. The file is over 50 MB", { tone: "bad", action: { label: "Try again", onClick: retry } })
+mui.toast("Draft saved", { place: "center" })   // snackbar: bottom center
+</code></pre>
+        </section>
+
+        <!-- ================================================= dialog -->
+        <section class="d-section" id="dialog">
+          <h2>Dialog</h2>
+          <p>Only for a decision that has to happen before anything else. The native dialog traps focus and closes on Escape. The confirm button says what it does.</p>
+          <div class="d-spec">
+            <div class="d-spec__preview">
+              <button class="m-btn m-btn--danger" type="button" data-dialog-open="demo-dialog">Delete recording</button>
+              <dialog class="m-dialog" id="demo-dialog" aria-labelledby="demo-dialog-title">
+                <div class="m-dialog__body">
+                  <h2 class="m-dialog__title" id="demo-dialog-title">Delete this recording?</h2>
+                  <p>“Onboarding walkthrough” and its 3 exports will be removed from this browser. This can't be undone.</p>
+                </div>
+                <div class="m-dialog__foot">
+                  <button class="m-btn" type="button" data-dialog-close autofocus>Keep it</button>
+                  <button class="m-btn m-btn--primary" type="button" data-dialog-close value="delete">Delete recording</button>
+                </div>
+              </dialog>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= backdrop -->
+        <section class="d-section" id="backdrop">
+          <h2>Backdrop</h2>
+          <p>Dims the page, or one panel with --local, while work blocks it. Add a spinner and a short line about what's happening. Toggle it with the hidden attribute.</p>
+          <div class="d-spec d-part">
+            <div class="d-spec__preview d-spec__preview--col">
+              <div class="m-card m-card__body" style="position:relative;min-height:160px">
+                <span class="m-card__title">Invoice INV-0042</span>
+                <p class="m-muted" style="margin-top:4px">৳ 35,300 · due 19 December</p>
+                <div class="m-backdrop m-backdrop--local"><span class="m-spinner m-spinner--lg"></span><span>Saving the PDF</span></div>
+              </div>
+              <div class="m-row" data-docs-skip><button class="m-btn m-btn--sm" type="button" data-demo="backdrop">Show the full-page version</button></div>
+            </div>
+          </div>
+<pre class="d-block"><code>
+&lt;div class="m-backdrop" hidden&gt;&lt;span class="m-spinner m-spinner--lg"&gt;&lt;/span&gt;&lt;span&gt;Exporting MP4&lt;/span&gt;&lt;/div&gt;
+</code></pre>
+          <div class="m-backdrop" id="demo-backdrop" hidden><span class="m-spinner m-spinner--lg"></span><span>Exporting MP4</span></div>
+        </section>
+
+        <!-- ================================================= empty -->
+        <section class="d-section" id="empty">
+          <h2>Empty state</h2>
+          <p>Say what will appear here and give the one action that makes it appear.</p>
+          <div class="d-spec">
+            <div class="d-spec__preview d-spec__preview--col">
+              <div class="m-empty">
+                <svg><use href="#i-inbox"></use></svg>
+                <span class="m-empty__title">No invoices yet</span>
+                <p>Invoices you make are saved in this browser and listed here.</p>
+                <button class="m-btn m-btn--primary" type="button"><svg><use href="#i-plus"></use></svg>New invoice</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= shell -->
+        <section class="d-section" id="shell">
+          <h2>App shell</h2>
+          <p>The frame for a dashboard: a sidebar, a sticky top bar and the content. A button with data-sidebar-toggle folds the sidebar to icons on wide screens (remembered for next time) and opens it as a drawer on screens 900 pixels and narrower. Mark the current page with aria-current. The live example below is built only from the kit.</p>
+          <div class="d-spec" data-nocode>
+            <div class="d-spec__preview" style="padding:0;overflow:hidden">
+              <iframe src="examples/dashboard.html" title="Dashboard example" loading="lazy" style="display:block;width:100%;height:560px;border:0"></iframe>
+            </div>
+          </div>
+          <p><a class="m-btn m-btn--sm m-btn--arrow" href="examples/dashboard">Open the full dashboard<svg><use href="#i-arrow"></use></svg></a></p>
+<pre class="d-block"><code>&lt;div class="m-shell"&gt;
+  &lt;aside class="m-sidebar" aria-label="Main"&gt;
+    &lt;div class="m-sidebar__head"&gt;&lt;a class="m-brand" href="/"&gt;…&lt;span class="m-sidebar__text"&gt;Store&lt;/span&gt;&lt;/a&gt;&lt;/div&gt;
+    &lt;nav class="m-sidebar__nav"&gt;
+      &lt;a class="m-sidebar__link" href="/" aria-current="page"&gt;&lt;svg&gt;…&lt;/svg&gt;&lt;span class="m-sidebar__text"&gt;Overview&lt;/span&gt;&lt;/a&gt;
+      &lt;a class="m-sidebar__link" href="/orders"&gt;&lt;svg&gt;…&lt;/svg&gt;&lt;span class="m-sidebar__text"&gt;Orders&lt;/span&gt;&lt;span class="m-count"&gt;12&lt;/span&gt;&lt;/a&gt;
+      &lt;div class="m-sidebar__label"&gt;Insights&lt;/div&gt;
+      …
+    &lt;/nav&gt;
+    &lt;div class="m-sidebar__foot"&gt;…&lt;/div&gt;
+  &lt;/aside&gt;
+  &lt;div class="m-shell__main"&gt;
+    &lt;header class="m-topbar"&gt;
+      &lt;button class="m-btn m-btn--ghost m-btn--icon m-btn--sm" type="button" data-sidebar-toggle aria-label="Toggle sidebar"&gt;…&lt;/button&gt;
+      &lt;nav class="m-breadcrumbs" aria-label="Breadcrumb"&gt;…&lt;/nav&gt;
+      &lt;div class="m-topbar__end"&gt;…&lt;/div&gt;
+    &lt;/header&gt;
+    &lt;main class="m-shell__content"&gt;
+      &lt;div class="m-shell__head"&gt;&lt;h1 class="m-shell__title"&gt;Overview&lt;/h1&gt; …&lt;/div&gt;
+      …
+    &lt;/main&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+        </section>
+
+        <!-- ================================================= stat -->
+        <section class="d-section" id="stat">
+          <h2>Stat card</h2>
+          <p>One number that matters, what it is, and how it moved. The delta is green going up and red going down; add --invert when down is good, like refunds. A spark chart at the foot shows the trend. Pair it with data-count-to to count up on arrival, and use m-grid--fit so a row of them fills the width.</p>
+          <div class="d-spec">
+            <div class="d-spec__preview d-spec__preview--col d-spec__preview--bg">
+              <div class="m-grid m-grid--fit" style="--m-min:200px">
+                <div class="m-stat">
+                  <span class="m-stat__label">Revenue</span>
+                  <span class="m-stat__value" data-count-to="482300" data-prefix="৳ ">৳ 482,300</span>
+                  <span class="m-stat__foot"><span class="m-stat__delta m-stat__delta--up">12.4%</span>vs last month</span>
+                  <div class="m-chart" data-type="spark" data-values="22,28,25,31,30,36,34,41,39,46,44,52" data-prefix="৳ " data-suffix="k" data-label="Revenue, last 12 weeks"></div>
+                </div>
+                <div class="m-stat">
+                  <span class="m-stat__label">Refunds</span>
+                  <span class="m-stat__value" data-count-to="1.8" data-decimals="1" data-suffix="%">1.8%</span>
+                  <span class="m-stat__foot"><span class="m-stat__delta m-stat__delta--down m-stat__delta--invert">0.4%</span>vs last month</span>
+                </div>
+                <div class="m-stat">
+                  <span class="m-stat__label">Active files</span>
+                  <span class="m-stat__value">312</span>
+                  <span class="m-stat__foot"><span class="m-stat__delta m-stat__delta--flat">0%</span>no change</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= charts -->
+        <section class="d-section" id="charts">
+          <h2>Charts</h2>
+          <p>Bar, line, area, donut and spark, drawn by ui.js as SVG with no library. Give the numbers in data attributes; the chart fits its box, redraws when the box or the data changes, follows the theme, shows a tooltip on hover, and carries a hidden table for screen readers. Several series go in data-series as JSON and get a legend. Colors come from --m-chart-1 to --m-chart-6. Set the height with --m-height.</p>
+          <div class="d-spec d-part">
+            <div class="d-spec__preview d-spec__preview--col">
+              <div class="m-chart" data-type="bar" data-label="Images compressed per day" data-labels="Sat,Sun,Mon,Tue,Wed,Thu,Fri" data-values="1240,1480,2210,2050,2380,2620,980"></div>
+            </div>
+          </div>
+          <div class="d-spec d-part">
+            <div class="d-spec__preview d-spec__preview--col">
+              <div class="m-chart" data-type="line" data-label="Visitors by month" data-labels="Jul,Aug,Sep,Oct,Nov,Dec"
+                data-series='[{"name":"compress","values":[4200,4800,5100,5900,6400,7100]},{"name":"invoice","values":[1800,2100,2600,2500,3100,3600]},{"name":"resize","values":[900,1200,1100,1500,1700,2100]}]'></div>
+            </div>
+          </div>
+          <div class="d-spec d-part">
+            <div class="d-spec__preview d-spec__preview--col">
+              <div class="m-chart" data-type="area" data-label="Storage used" data-suffix=" GB" data-labels="Mon,Tue,Wed,Thu,Fri,Sat,Sun" data-values="3.1,3.4,3.3,3.9,4.2,4.1,4.6" style="--m-height:180px"></div>
+            </div>
+          </div>
+          <div class="d-spec d-part">
+            <div class="d-spec__preview">
+              <div class="m-chart" data-type="donut" data-label="Files by type" data-center-label="files" data-labels="Images,PDFs,Audio,Other" data-values="182,64,31,12" style="max-width:280px"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= filter bar -->
+        <section class="d-section" id="filterbar">
+          <h2>Filter bar</h2>
+          <p>Search plus chips above a list. A chip with aria-pressed toggles; inside data-single only one stays on. A removable chip shows a filter that's set, and its button with data-chip-remove takes it away. Clear all, with data-filter-clear, resets the bar and hides itself when there's nothing to clear. Listen for m:filter, m:chip-remove and m:filter-clear to update the list.</p>
+          <div class="d-spec">
+            <div class="d-spec__preview d-spec__preview--col">
+              <div class="m-filterbar">
+                <input class="m-input m-input--sm m-filterbar__search" type="search" placeholder="Search files" aria-label="Search files">
+                <div class="m-row" style="--m-gap:var(--m-s-2)" data-single>
+                  <button class="m-chip" type="button" aria-pressed="true">Images <span class="m-count">182</span></button>
+                  <button class="m-chip" type="button" aria-pressed="false">PDFs <span class="m-count">64</span></button>
+                  <button class="m-chip" type="button" aria-pressed="false">Audio <span class="m-count">31</span></button>
+                </div>
+                <span class="m-chip m-chip--removable">Over 1 MB<button class="m-chip__x" type="button" data-chip-remove aria-label="Remove Over 1 MB"><svg><use href="#i-x"></use></svg></button></span>
+                <button class="m-btn m-btn--ghost m-btn--sm" type="button" data-filter-clear>Clear all</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= breadcrumbs -->
+        <section class="d-section" id="breadcrumbs">
+          <h2>Breadcrumbs</h2>
+          <p>Where this page sits. Every step but the last is a link; the last is the current page.</p>
+          <div class="d-spec">
+            <div class="d-spec__preview">
+              <nav class="m-breadcrumbs" aria-label="Breadcrumb">
+                <ol>
+                  <li><a href="#breadcrumbs">Store</a></li>
+                  <li><a href="#breadcrumbs">Orders</a></li>
+                  <li><span aria-current="page">#4821</span></li>
+                </ol>
+              </nav>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= drawer -->
+        <section class="d-section" id="drawer">
+          <h2>Drawer</h2>
+          <p>A dialog that slides in from an edge, for details and forms that need room but shouldn't leave the page. From the right by default; --left and --bottom (a sheet, good on phones) also work. Open it with data-dialog-open like any dialog; Escape and the scrim close it. Set the width with --m-width.</p>
+          <div class="d-spec">
+            <div class="d-spec__preview">
+              <button class="m-btn" type="button" data-dialog-open="demo-drawer">Open drawer</button>
+              <button class="m-btn" type="button" data-dialog-open="demo-sheet">Open bottom sheet</button>
+              <dialog class="m-drawer" id="demo-drawer" aria-labelledby="demo-drawer-title">
+                <div class="m-drawer__head">
+                  <h2 class="m-drawer__title" id="demo-drawer-title">Export settings</h2>
+                  <button class="m-btn m-btn--ghost m-btn--icon m-btn--sm" type="button" data-dialog-close aria-label="Close"><svg><use href="#i-x"></use></svg></button>
+                </div>
+                <div class="m-drawer__body">
+                  <div class="m-field"><label class="m-label" for="demo-drawer-name">File name</label><input class="m-input" id="demo-drawer-name" value="invoice-0412"></div>
+                  <label class="m-row"><input class="m-switch" type="checkbox" checked>Include a cover page</label>
+                </div>
+                <div class="m-drawer__foot">
+                  <button class="m-btn" type="button" data-dialog-close>Cancel</button>
+                  <button class="m-btn m-btn--primary" type="button" data-dialog-close value="save">Save</button>
+                </div>
+              </dialog>
+              <dialog class="m-drawer m-drawer--bottom" id="demo-sheet" aria-labelledby="demo-sheet-title">
+                <div class="m-drawer__head">
+                  <h2 class="m-drawer__title" id="demo-sheet-title">Share</h2>
+                  <button class="m-btn m-btn--ghost m-btn--icon m-btn--sm" type="button" data-dialog-close aria-label="Close"><svg><use href="#i-x"></use></svg></button>
+                </div>
+                <div class="m-drawer__body">
+                  <p class="m-muted">Anyone with the link can view this file for 7 days.</p>
+                  <button class="m-btn" type="button" data-copy="https://mosaddik.dev/s/x7k2"><svg><use href="#i-link"></use></svg>Copy link</button>
+                </div>
+              </dialog>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= popover -->
+        <section class="d-section" id="popover">
+          <h2>Popover</h2>
+          <p>Rich content next to a button: a short explanation, a small form, a preview. It uses the native popover attribute, so it opens without the script and closes on Escape or a click outside; ui.js places it under its button. For a list of actions, use a menu.</p>
+          <div class="d-spec">
+            <div class="d-spec__preview">
+              <button class="m-btn" type="button" popovertarget="demo-pop"><svg><use href="#i-info"></use></svg>What is lossless?</button>
+              <div class="m-popover" id="demo-pop" popover>
+                <span class="m-popover__title">Lossless</span>
+                <p>The file gets smaller without changing a single pixel. Savings are smaller than lossy, usually 10 to 30 percent.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= stepper -->
+        <section class="d-section" id="stepper">
+          <h2>Stepper</h2>
+          <p>Where someone is in a flow of a few steps. Done steps fill with ink and show a check, the current one rings in the accent and carries aria-current="step". Empty dots number themselves. Use --vertical in a narrow column.</p>
+          <div class="d-spec d-part">
+            <div class="d-spec__preview d-spec__preview--col">
+              <ol class="m-stepper">
+                <li class="m-step" data-state="done"><span class="m-step__dot"></span><span class="m-step__body"><span class="m-step__label">Upload</span><span class="m-step__hint">12 files</span></span></li>
+                <li class="m-step" data-state="current" aria-current="step"><span class="m-step__dot"></span><span class="m-step__body"><span class="m-step__label">Settings</span><span class="m-step__hint">Size and format</span></span></li>
+                <li class="m-step"><span class="m-step__dot"></span><span class="m-step__body"><span class="m-step__label">Review</span></span></li>
+                <li class="m-step"><span class="m-step__dot"></span><span class="m-step__body"><span class="m-step__label">Download</span></span></li>
+              </ol>
+            </div>
+          </div>
+          <div class="d-spec d-part">
+            <div class="d-spec__preview d-spec__preview--col" style="max-width:320px">
+              <ol class="m-stepper m-stepper--vertical">
+                <li class="m-step" data-state="done"><span class="m-step__dot"></span><span class="m-step__body"><span class="m-step__label">Account</span></span></li>
+                <li class="m-step" data-state="current" aria-current="step"><span class="m-step__dot"></span><span class="m-step__body"><span class="m-step__label">Business details</span><span class="m-step__hint">Name, address, tax number</span></span></li>
+                <li class="m-step"><span class="m-step__dot"></span><span class="m-step__body"><span class="m-step__label">Payouts</span></span></li>
+              </ol>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= command palette -->
+        <section class="d-section" id="command">
+          <h2>Command palette</h2>
+          <p>Jump anywhere or run an action from the keyboard. A dialog with data-hotkey="k" opens on ⌘K or Ctrl K, and any data-dialog-open button opens it too. Typing filters items by their text and data-keywords; arrows move, Enter picks. Items are links or buttons, so they can open pages, toggle the theme or open another dialog. Picking one fires m:command.</p>
+          <div class="d-spec">
+            <div class="d-spec__preview">
+              <button class="m-btn" type="button" data-dialog-open="demo-cmd"><svg><use href="#i-search"></use></svg>Search docs<span class="m-kbd">⌘K</span></button>
+              <dialog class="m-command" id="demo-cmd" data-hotkey="k" aria-label="Search docs">
+                <div class="m-command__search">
+                  <input class="m-command__input" placeholder="Search components" role="combobox" aria-expanded="true" aria-controls="demo-cmd-list" aria-label="Search components">
+                  <span class="m-kbd">Esc</span>
+                </div>
+                <div class="m-command__list" id="demo-cmd-list" role="listbox">
+                  <div class="m-command__group">Components</div>
+                  <a class="m-command__item" href="#button">Button</a>
+                  <a class="m-command__item" href="#charts" data-keywords="graph bar line donut">Charts</a>
+                  <a class="m-command__item" href="#table" data-keywords="sort select rows">Table</a>
+                  <a class="m-command__item" href="#drawer" data-keywords="sheet panel">Drawer</a>
+                  <a class="m-command__item" href="#otp" data-keywords="code pin verify">One-time code</a>
+                  <div class="m-command__group">Actions</div>
+                  <button class="m-command__item" type="button" data-theme-toggle data-keywords="dark light mode"><svg><use href="#i-moon"></use></svg>Switch theme</button>
+                  <a class="m-command__item" href="examples/dashboard"><svg><use href="#i-arrow"></use></svg>Open the dashboard example</a>
+                  <div class="m-command__empty" hidden>Nothing matches.</div>
+                </div>
+                <div class="m-command__foot"><span><span class="m-kbd">↑</span><span class="m-kbd">↓</span>move</span><span><span class="m-kbd">↵</span>open</span></div>
+              </dialog>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= count-up and ticker -->
+        <section class="d-section" id="count">
+          <h2>Count-up and ticker</h2>
+          <p>Numbers that move. data-count-to counts up once, when the number scrolls into view; write the final value inside so it reads right without the script. A m-ticker rolls each digit to its new value whenever you change data-value, for numbers that update live. Both take data-prefix, data-suffix and data-decimals. With reduced motion they just show the value.</p>
+          <div class="d-spec">
+            <div class="d-spec__preview" style="gap:var(--m-s-10)">
+              <div class="m-stack" style="--m-gap:var(--m-s-1)"><span class="m-meta">Images compressed</span><span class="m-stat__value" data-count-to="1284093">1,284,093</span></div>
+              <div class="m-stack" style="--m-gap:var(--m-s-1)"><span class="m-meta">Online now</span><span class="m-stat__value"><span class="m-ticker" id="demo-ticker" data-value="1284">1,284</span></span></div>
+              <button class="m-btn m-btn--sm" type="button" data-demo="ticker" data-docs-skip>Change</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= reveal -->
+        <section class="d-section" id="reveal">
+          <h2>Reveal on scroll</h2>
+          <p>data-reveal fades an element up as it enters the screen; data-reveal="stagger" does each child in turn. Add the class m-js to the page in the head snippet so nothing flashes before the script runs. With reduced motion, or if the script never loads, everything simply shows.</p>
+          <div class="d-spec">
+            <div class="d-spec__preview d-spec__preview--col">
+              <div class="m-grid m-grid--fit" style="--m-min:140px" data-reveal="stagger">
+                <div class="m-card m-card__body">Compress</div>
+                <div class="m-card m-card__body">Resize</div>
+                <div class="m-card m-card__body">Convert</div>
+                <div class="m-card m-card__body">Invoice</div>
+              </div>
+              <div data-docs-skip><button class="m-btn m-btn--sm" type="button" data-demo="reveal">Replay</button></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= ring -->
+        <section class="d-section" id="ring">
+          <h2>Progress ring</h2>
+          <p>Progress in a small round space, like a card corner or an upload thumbnail. Set --m-value from 0 to 100 and it eases to the new value. --signal and --ok change the color; --busy spins when the amount isn't known.</p>
+          <div class="d-spec">
+            <div class="d-spec__preview" style="gap:var(--m-s-8)">
+              <div class="m-ring" id="demo-ring" style="--m-value:64" role="progressbar" aria-valuenow="64" aria-valuemin="0" aria-valuemax="100" aria-label="Upload">64%</div>
+              <div class="m-ring m-ring--lg m-ring--signal" style="--m-value:82" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100" aria-label="Storage used">82%</div>
+              <div class="m-ring m-ring--sm m-ring--ok" style="--m-value:100" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100" aria-label="Done"></div>
+              <div class="m-ring m-ring--sm m-ring--busy" role="status" aria-label="Working"></div>
+              <button class="m-btn m-btn--sm" type="button" data-demo="ring" data-docs-skip>Change</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================= bar -->
+        <section class="d-section" id="bar">
+          <h2>App bar and footer</h2>
+          <p>The same top and bottom on every tool, so people always know where they are. The mark is three ruler ticks. The tool name follows the slash.</p>
+          <div class="d-spec">
+            <div class="d-spec__preview d-spec__preview--col" style="padding:0;gap:0">
+              <header class="m-bar" style="position:static">
+                <a class="m-brand" href="#bar"><svg class="m-brand__mark"><use href="#i-mark"></use></svg>mosaddik.dev<span class="m-brand__tool">compress</span></a>
+                <nav class="m-bar__nav" aria-label="Main">
+                  <a class="m-bar__link" href="#bar">All tools</a>
+                  <a class="m-bar__link" href="#bar">About</a>
+                </nav>
+                <button class="m-btn m-btn--ghost m-btn--icon m-btn--sm" type="button" data-theme-toggle aria-label="Dark theme"><svg><use href="#i-moon"></use></svg></button>
+              </header>
+              <div style="height:120px"></div>
+              <footer class="m-foot">
+                <span>Free, no sign-up. Files stay on your device.</span>
+                <a href="#bar">Privacy</a>
+                <a href="#bar">Source</a>
+                <span class="m-foot__end">mosaddik.dev</span>
+              </footer>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </main>
+  </div>
+</div>
+
+<script>
+  // docs only: show the mixed state on the demo checkbox
+  document.querySelectorAll("[data-indeterminate]").forEach((c) => (c.indeterminate = true));
+</script>
+</body>
+</html>

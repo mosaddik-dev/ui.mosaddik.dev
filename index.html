@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>mosaddik ui · a design system your agent can follow</title>
+  <meta name="description" content="The plain-CSS kit behind every mosaddik.dev tool. Over 40 components, tokens and rules in light and dark. Paste one prompt into your coding agent and it builds with them.">
+  <script>document.documentElement.classList.add("m-js");try{const t=localStorage.getItem("m-theme");if(t)document.documentElement.dataset.theme=t}catch{}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="v1/mosaddik.css">
+  <link rel="stylesheet" href="site/home.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Crect x='1' y='1' width='20' height='20' rx='5' fill='%231f1b16'/%3E%3Cpath d='M7 6v10M11 10v6M15 6v10' stroke='%23fdfbf7' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+  <script src="v1/ui.js" defer></script>
+</head>
+<body>
+
+<!-- Lucide icons, used at 16px -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></symbol>
+    <symbol id="i-mark" viewBox="0 0 22 22"><rect x="1" y="1" width="20" height="20" rx="5" style="fill:var(--m-ink)"/><path d="M7 6v10M11 10v6M15 6v10" style="stroke:var(--m-on-ink)" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+    <symbol id="i-layout" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></symbol>
+    <symbol id="i-moon2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+  </defs>
+</svg>
+
+<header class="m-bar">
+  <a class="m-brand" href="./"><svg class="m-brand__mark"><use href="#i-mark"></use></svg>mosaddik ui</a>
+  <nav class="m-bar__nav" aria-label="Main">
+    <a class="m-bar__link" href="docs">Docs</a>
+    <a class="m-bar__link" href="docs#button">Components</a>
+    <a class="m-bar__link" href="agent.md">For agents</a>
+    <a class="m-bar__link" href="releases">Releases</a>
+  </nav>
+  <button class="m-btn m-btn--sm h-search" type="button" data-dialog-open="h-cmd"><svg><use href="#i-search"></use></svg>Search<span class="m-kbd">⌘K</span></button>
+  <button class="m-btn m-btn--ghost m-btn--icon m-btn--sm" type="button" data-theme-toggle aria-label="Dark theme" data-tip="Theme" data-tip-pos="bottom"><svg><use href="#i-moon"></use></svg></button>
+</header>
+
+<main>
+  <!-- ============================================ hero -->
+  <section class="h-hero m-container m-container--wide">
+    <div class="h-hero__copy">
+      <a class="m-tag m-tag--outline h-new" href="releases">New in v1.4 · dashboards, charts and motion</a>
+      <h1>Give your agent a design&nbsp;system it can&nbsp;follow</h1>
+      <p class="h-lead">mosaddik ui is the plain-CSS kit behind every mosaddik.dev tool. Paste one prompt into Claude Code, Cursor or Codex and it builds with real components, tokens and rules, in light and dark. No framework, no build step.</p>
+      <div class="m-row h-cta">
+        <button class="m-btn m-btn--primary m-btn--lg" type="button" data-copy="#prompt"><svg><use href="#i-copy"></use></svg><span data-copy-label>Copy prompt</span></button>
+        <a class="m-btn m-btn--lg m-btn--arrow" href="docs#button">Browse components<svg><use href="#i-arrow"></use></svg></a>
+      </div>
+      <p class="h-prompt" id="prompt">Use mosaddik ui for this project's interface. Before you write any UI, read https://ui.mosaddik.dev/agent.md and follow it exactly: download the kit into the project, build with its m- classes and tokens instead of custom CSS, and go through its checklist before you finish.</p>
+      <p class="m-meta h-alt">Prefer to do it yourself? <a href="download/mosaddik-ui.zip" download>Download v1.4</a> or <a href="docs#install">link the CDN</a>.</p>
+    </div>
+
+    <!-- every piece here is a live kit component -->
+    <div class="h-mosaic" aria-label="Live components">
+      <div class="h-col">
+        <div class="m-stat">
+          <span class="m-stat__label">Images compressed</span>
+          <span class="m-stat__value" data-count-to="1284093">1,284,093</span>
+          <span class="m-stat__foot"><span class="m-stat__delta m-stat__delta--up">18.2%</span>this month</span>
+          <div class="m-chart" data-type="spark" data-values="31,38,35,44,42,51,49,58,56,64,61,72" data-suffix="k" data-label="Images compressed, last 12 weeks" data-color="var(--m-chart-2)"></div>
+        </div>
+
+        <article class="m-card h-task">
+          <div class="m-card__body m-stack" style="--m-gap:var(--m-s-4)">
+            <div class="m-row m-row--between">
+              <span class="m-row m-meta" style="--m-gap:6px"><svg class="h-ico"><use href="#i-clock"></use></svg>Due 19 December</span>
+              <span class="m-tag m-tag--warn">In review</span>
+            </div>
+            <div>
+              <span class="h-task__title">Ship the invoice tool</span>
+              <p class="m-meta" style="margin-top:2px">PDF export, Bangla numbers, dark theme</p>
+            </div>
+            <div class="m-row m-row--between">
+              <span class="m-avatar-group">
+                <span class="m-avatar m-avatar--signal">MB</span><span class="m-avatar m-avatar--ink">MB</span><span class="m-avatar">MB</span>
+              </span>
+              <span class="m-mono m-meta">60%</span>
+            </div>
+            <progress class="m-progress" value="60" max="100" aria-label="Invoice tool progress"></progress>
+          </div>
+        </article>
+
+        <div class="m-filterbar h-tags" data-single>
+          <button class="m-chip" type="button" aria-pressed="true">All <span class="m-count">62</span></button>
+          <button class="m-chip" type="button" aria-pressed="false">Inputs</button>
+          <button class="m-chip" type="button" aria-pressed="false">Charts</button>
+          <button class="m-chip" type="button" aria-pressed="false">Motion</button>
+        </div>
+
+        <div class="m-card m-card__body">
+          <ol class="m-timeline">
+            <li class="m-timeline__item" data-state="done"><span class="m-timeline__time">10:02</span><span class="m-timeline__title">12 photos uploaded</span></li>
+            <li class="m-timeline__item" data-state="done"><span class="m-timeline__time">10:03</span><span class="m-timeline__title">Compressed, 85% smaller</span></li>
+            <li class="m-timeline__item" data-state="current"><span class="m-timeline__time">10:04</span><span class="m-timeline__title">Packing the zip</span></li>
+          </ol>
+        </div>
+
+        <div class="m-card m-card__body m-stack" style="--m-gap:var(--m-s-3)">
+          <div class="m-field">
+            <label class="m-label" for="h-format">Format</label>
+            <select class="m-select" id="h-format"><option>WebP</option><option selected>JPG</option><option>PNG</option><option>AVIF</option></select>
+          </div>
+          <label class="m-choice h-switch"><input class="m-switch" type="checkbox" role="switch" checked><span>Strip location</span></label>
+        </div>
+      </div>
+
+      <div class="h-col">
+        <div class="m-segmented h-seg" role="radiogroup" aria-label="View">
+          <input type="radio" name="h-view" id="h-v1" checked><label for="h-v1">Grid</label>
+          <input type="radio" name="h-view" id="h-v2"><label for="h-v2">List</label>
+          <input type="radio" name="h-view" id="h-v3"><label for="h-v3">Board</label>
+        </div>
+
+        <div class="m-card">
+          <div class="m-card__head"><span class="m-card__title">This week</span><span class="m-meta" style="margin-left:auto">files per day</span></div>
+          <div class="m-card__body">
+            <div class="m-chart" data-type="bar" style="--m-height:150px" data-label="Files per day this week" data-labels="Sat,Sun,Mon,Tue,Wed,Thu,Fri" data-values="124,148,221,205,238,262,98"></div>
+          </div>
+        </div>
+
+        <div class="m-card m-card__body">
+          <div class="m-field">
+            <div class="m-row m-row--between"><label class="m-label" for="h-q">Quality</label><output class="m-mono" id="h-q-out" for="h-q">82</output></div>
+            <input class="m-range" id="h-q" type="range" min="10" max="100" value="82" oninput="document.getElementById('h-q-out').textContent=this.value">
+          </div>
+        </div>
+
+        <div class="m-card">
+          <div class="m-tabs h-tabs" role="tablist" aria-label="Output">
+            <button class="m-tab" role="tab" type="button" id="h-t1" aria-controls="h-p1" aria-selected="true">Preview</button>
+            <button class="m-tab" role="tab" type="button" id="h-t2" aria-controls="h-p2" aria-selected="false">HTML</button>
+            <button class="m-tab" role="tab" type="button" id="h-t3" aria-controls="h-p3" aria-selected="false">Files <span class="m-count">3</span></button>
+          </div>
+          <div class="m-tabpanel h-panel" role="tabpanel" id="h-p1" aria-labelledby="h-t1"><p class="m-muted">The README as GitHub shows it.</p></div>
+          <div class="m-tabpanel h-panel" role="tabpanel" id="h-p2" aria-labelledby="h-t2" hidden><p class="m-muted">The HTML, ready to paste.</p></div>
+          <div class="m-tabpanel h-panel" role="tabpanel" id="h-p3" aria-labelledby="h-t3" hidden><p class="m-muted">README.md, LICENSE, CONTRIBUTING.md</p></div>
+        </div>
+
+        <div class="m-audio">
+          <img class="m-audio__cover" src="site/media/art-dunes.svg" alt="">
+          <div class="m-audio__main">
+            <div class="m-audio__head"><span class="m-audio__title">Warm room tone</span><span class="m-audio__meta">Demo · 24 seconds</span></div>
+            <audio src="site/media/demo-audio.m4a" controls preload="metadata"></audio>
+          </div>
+        </div>
+
+        <div class="m-card m-card__body m-row m-row--between">
+          <div class="m-stack" style="--m-gap:2px"><span class="m-label">Rate this tool</span><span class="m-meta">4.8 from 1,204 people</span></div>
+          <fieldset class="m-rating m-rating--sm">
+            <legend class="m-sr">Rate this tool</legend>
+            <input type="radio" name="h-rate" id="h-rate-5" value="5" checked><label for="h-rate-5" aria-label="5 stars"></label>
+            <input type="radio" name="h-rate" id="h-rate-4" value="4"><label for="h-rate-4" aria-label="4 stars"></label>
+            <input type="radio" name="h-rate" id="h-rate-3" value="3"><label for="h-rate-3" aria-label="3 stars"></label>
+            <input type="radio" name="h-rate" id="h-rate-2" value="2"><label for="h-rate-2" aria-label="2 stars"></label>
+            <input type="radio" name="h-rate" id="h-rate-1" value="1"><label for="h-rate-1" aria-label="1 star"></label>
+          </fieldset>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ dashboard showcase -->
+  <section class="h-section m-container m-container--wide" id="dashboard">
+    <div class="h-split">
+      <div class="h-section__head" data-reveal>
+        <span class="m-tag m-tag--outline">New in v1.4</span>
+        <h2 style="margin-top:var(--m-s-3)">Dashboards out of the box</h2>
+        <p>An app shell with a folding sidebar, stat cards that count up, charts drawn with no library, a table that sorts and selects, filter chips, drawers and a ⌘K command palette. All plain CSS and one script, in light and dark.</p>
+        <div class="m-row" style="margin-top:var(--m-s-5)">
+          <a class="m-btn m-btn--primary m-btn--arrow" href="examples/dashboard">Open the live dashboard<svg><use href="#i-arrow"></use></svg></a>
+          <a class="m-btn" href="docs#charts">See the charts</a>
+        </div>
+      </div>
+      <div class="m-grid h-dash-stats" style="--m-cols:2" data-reveal="stagger">
+        <div class="m-stat"><span class="m-stat__label">Revenue</span><span class="m-stat__value" data-count-to="482300" data-prefix="৳ ">৳ 482,300</span><span class="m-stat__foot"><span class="m-stat__delta m-stat__delta--up">12.4%</span>vs last month</span></div>
+        <div class="m-stat"><span class="m-stat__label">Online now</span><span class="m-stat__value"><span class="m-ticker" id="h-live" data-value="214">214</span></span><span class="m-stat__foot"><span class="m-status m-status--live">Live</span></span></div>
+        <div class="m-card m-card__body m-span--full">
+          <div class="m-chart" data-type="area" style="--m-height:200px" data-label="Visitors by month" data-labels="Jul,Aug,Sep,Oct,Nov,Dec"
+            data-series='[{"name":"This year","values":[4200,4800,5100,5900,6400,7100]},{"name":"Last year","values":[3100,3400,3900,4100,4600,5200]}]'></div>
+        </div>
+      </div>
+    </div>
+    <a class="h-shot" href="examples/dashboard" aria-label="Open the dashboard example" data-reveal>
+      <iframe src="examples/dashboard.html" title="Dashboard example, built only from mosaddik ui" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+    </a>
+  </section>
+
+  <!-- ============================================ three ways in -->
+  <section class="h-section m-container m-container--wide" id="start">
+    <div class="h-section__head">
+      <h2>Three ways to start</h2>
+      <p>Most people hand it to an agent. Every way ends with the same two lines in your page.</p>
+    </div>
+    <div class="m-grid h-ways" style="--m-cols:3" data-reveal="stagger">
+      <article class="m-card m-card__body h-way">
+        <svg class="h-way__ico"><use href="#i-sparkle"></use></svg>
+        <h3>Ask your agent</h3>
+        <p class="m-muted">Copy the prompt and paste it into any coding agent. It reads the instructions, installs the kit and builds with it.</p>
+        <button class="m-btn" type="button" data-copy="#prompt"><svg><use href="#i-copy"></use></svg><span data-copy-label>Copy prompt</span></button>
+      </article>
+      <article class="m-card m-card__body h-way">
+        <svg class="h-way__ico"><use href="#i-download"></use></svg>
+        <h3>Download a copy</h3>
+        <p class="m-muted">Put the folder in your site and link it from there. Your pages keep working even if this site is down.</p>
+        <a class="m-btn" href="download/mosaddik-ui.zip" download><svg><use href="#i-download"></use></svg>Download v1.4</a>
+      </article>
+      <article class="m-card m-card__body h-way">
+        <svg class="h-way__ico"><use href="#i-globe"></use></svg>
+        <h3>Link the CDN</h3>
+        <p class="m-muted">Two lines in your head. You get every fix the day it ships, and /v1/ never breaks a page.</p>
+        <div class="m-input-group">
+          <input class="m-input m-input--mono" id="cdn" value='<link rel="stylesheet" href="https://ui.mosaddik.dev/v1/mosaddik.css">' readonly aria-label="CDN link">
+          <button class="m-btn m-btn--sm" type="button" data-copy="#cdn"><span data-copy-label>Copy</span></button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============================================ what's inside -->
+  <section class="h-section m-container m-container--wide" id="inside">
+    <div class="h-section__head">
+      <h2>What's inside</h2>
+      <p>Every component has hover, pressed, focus and disabled states, works with a keyboard and has a dark twin.</p>
+    </div>
+    <div class="m-grid h-groups" style="--m-cols:3" data-reveal="stagger">
+      <div class="m-card m-card__body"><h3>Layout</h3><p><a href="docs#layout">Container</a> · <a href="docs#layout">Stack</a> · <a href="docs#layout">Grid</a> · <a href="docs#shell">App shell</a> · <a href="docs#bar">App bar</a> · <a href="docs#bar">Footer</a></p></div>
+      <div class="m-card m-card__body"><h3>Actions</h3><p><a href="docs#button">Button</a> · <a href="docs#button">Call to action</a> · <a href="docs#menu">Menu</a> · <a href="docs#keycap">Keycap</a> · <a href="docs#tooltip">Tooltip</a> · <a href="docs#pagination">Pagination</a> · <a href="docs#breadcrumbs">Breadcrumbs</a> · <a href="docs#command">Command palette</a></p></div>
+      <div class="m-card m-card__body"><h3>Inputs</h3><p><a href="docs#field">Text field</a> · <a href="docs#select">Select</a> · <a href="docs#native">Color picker</a> · <a href="docs#native">Date and time</a> · <a href="docs#check">Checkbox</a> · <a href="docs#check">Radio</a> · <a href="docs#switch">Switch</a> · <a href="docs#segmented">Segmented</a> · <a href="docs#range">Slider</a> · <a href="docs#drop">Dropzone</a> · <a href="docs#combobox">Combobox</a> · <a href="docs#tags-input">Tags input</a> · <a href="docs#number">Number stepper</a> · <a href="docs#otp">One-time code</a> · <a href="docs#rating">Rating</a></p></div>
+      <div class="m-card m-card__body"><h3>Display</h3><p><a href="docs#card">Card</a> · <a href="docs#stage">Stage</a> · <a href="docs#file">File row</a> · <a href="docs#table">Table</a> · <a href="docs#image-list">Image list</a> · <a href="docs#timeline">Timeline</a> · <a href="docs#tag">Tag</a> · <a href="docs#tag">Status</a> · <a href="docs#avatar">Avatar</a> · <a href="docs#tabs">Tabs</a> · <a href="docs#details">Accordion</a></p></div>
+      <div class="m-card m-card__body"><h3>Media</h3><p><a href="docs#video">Video player</a> · <a href="docs#audio">Audio player</a> · <a href="docs#image-list">Gallery</a></p></div>
+      <div class="m-card m-card__body"><h3>Feedback</h3><p><a href="docs#progress">Progress</a> · <a href="docs#progress">Meter</a> · <a href="docs#progress">Spinner</a> · <a href="docs#progress">Skeleton</a> · <a href="docs#notice">Notice</a> · <a href="docs#toast">Toast</a> · <a href="docs#toast">Snackbar</a> · <a href="docs#dialog">Dialog</a> · <a href="docs#drawer">Drawer</a> · <a href="docs#popover">Popover</a> · <a href="docs#backdrop">Backdrop</a> · <a href="docs#empty">Empty state</a> · <a href="docs#ring">Progress ring</a></p></div>
+      <div class="m-card m-card__body"><h3>Dashboard</h3><p><a href="docs#stat">Stat card</a> · <a href="docs#charts">Bar, line, area, donut and spark charts</a> · <a href="docs#table">Sortable table</a> · <a href="docs#table">Bulk actions</a> · <a href="docs#filterbar">Filter bar</a> · <a href="docs#stepper">Stepper</a></p></div>
+      <div class="m-card m-card__body"><h3>Motion</h3><p><a href="docs#count">Count-up</a> · <a href="docs#count">Number ticker</a> · <a href="docs#reveal">Reveal on scroll</a> · <a href="docs#tabs">Sliding tabs</a> · <a href="docs#details">Smooth accordion</a> · <a href="docs#toast">Toast stack</a> · <a href="docs#progress">Skeleton shimmer</a></p></div>
+    </div>
+  </section>
+
+  <!-- ============================================ closing cta -->
+  <section class="h-section m-container m-container--wide">
+    <div class="m-card h-end">
+      <div>
+        <h2>Ready when your agent is</h2>
+        <p class="m-muted">One prompt. The agent does the rest, and checks its own work against the kit's rules before it hands it back.</p>
+      </div>
+      <div class="m-row">
+        <button class="m-btn m-btn--primary m-btn--lg" type="button" data-copy="#prompt"><svg><use href="#i-copy"></use></svg><span data-copy-label>Copy prompt</span></button>
+        <a class="m-btn m-btn--lg m-btn--arrow" href="docs">Read the docs<svg><use href="#i-arrow"></use></svg></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="m-foot">
+  <span>mosaddik ui · plain CSS and one small script</span>
+  <a href="docs">Docs</a>
+  <a href="agent.md">For agents</a>
+  <a href="releases">Releases</a>
+  <span class="m-foot__end"><a href="https://mosaddik.dev">mosaddik.dev</a></span>
+</footer>
+
+<!-- search: ⌘K or Ctrl K -->
+<dialog class="m-command" id="h-cmd" data-hotkey="k" aria-label="Search the kit">
+  <div class="m-command__search">
+    <input class="m-command__input" placeholder="Search components" role="combobox" aria-expanded="true" aria-controls="h-cmd-list" aria-label="Search components">
+    <span class="m-kbd">Esc</span>
+  </div>
+  <div class="m-command__list" id="h-cmd-list" role="listbox">
+    <div class="m-command__group">Start</div>
+    <button class="m-command__item" type="button" data-copy="#prompt" data-keywords="agent claude cursor codex"><svg><use href="#i-copy"></use></svg>Copy the agent prompt</button>
+    <a class="m-command__item" href="examples/dashboard" data-keywords="example admin"><svg><use href="#i-layout"></use></svg>Open the dashboard example</a>
+    <a class="m-command__item" href="download/mosaddik-ui.zip" data-keywords="zip install"><svg><use href="#i-download"></use></svg>Download the kit</a>
+    <div class="m-command__group">Components</div>
+    <a class="m-command__item" href="docs#button">Button</a>
+    <a class="m-command__item" href="docs#field" data-keywords="input text">Text field</a>
+    <a class="m-command__item" href="docs#select" data-keywords="dropdown">Select</a>
+    <a class="m-command__item" href="docs#combobox" data-keywords="autocomplete suggest">Combobox</a>
+    <a class="m-command__item" href="docs#charts" data-keywords="graph bar line donut spark">Charts</a>
+    <a class="m-command__item" href="docs#stat" data-keywords="kpi metric number">Stat card</a>
+    <a class="m-command__item" href="docs#table" data-keywords="sort select rows bulk">Table</a>
+    <a class="m-command__item" href="docs#shell" data-keywords="sidebar layout">App shell</a>
+    <a class="m-command__item" href="docs#drawer" data-keywords="sheet panel">Drawer</a>
+    <a class="m-command__item" href="docs#dialog" data-keywords="modal">Dialog</a>
+    <a class="m-command__item" href="docs#toast" data-keywords="snackbar notification">Toast</a>
+    <a class="m-command__item" href="docs#otp" data-keywords="code pin verify">One-time code</a>
+    <a class="m-command__item" href="docs#video" data-keywords="player media">Video player</a>
+    <div class="m-command__group">Actions</div>
+    <button class="m-command__item" type="button" data-theme-toggle data-keywords="dark light mode"><svg><use href="#i-moon2"></use></svg>Switch theme</button>
+    <div class="m-command__empty" hidden>Nothing matches. <a href="docs">Browse the docs</a>.</div>
+  </div>
+  <div class="m-command__foot"><span><span class="m-kbd">↑</span><span class="m-kbd">↓</span>move</span><span><span class="m-kbd">↵</span>open</span></div>
+</dialog>
+
+<script>
+  // demo only: the live number drifts so the ticker has something to roll
+  setInterval(() => { const n = document.getElementById("h-live"); if (n) n.dataset.value = Math.max(150, +n.dataset.value + Math.round(Math.random() * 20 - 9)); }, 3000);
+  // links from before the docs moved (ui.mosaddik.dev/#button) go to the docs section
+  (() => { const h = location.hash.slice(1); if (h && !document.getElementById(h)) location.replace("docs#" + h); })();
+</script>
+</body>
+</html>

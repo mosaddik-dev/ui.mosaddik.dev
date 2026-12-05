@@ -1,0 +1,7 @@
+/* mosaddik ui v1 — everything in one link:
+   <link rel="stylesheet" href="https://ui.mosaddik.dev/v1/mosaddik.css">
+   Or load the parts you need, in this order: fonts, tokens, base, components. */
+@import url("./fonts.css");
+@import url("./tokens.css");
+@import url("./base.css");
+@import url("./components.css");

@@ -1,0 +1,220 @@
+/* mosaddik ui — tokens v1
+   Every value the library uses lives here. Apps may read these, and may
+   override them on :root, but should not invent their own. */
+
+:root {
+  /* ---------- type ---------- */
+  --m-font: "Schibsted Grotesk", "Anek Bangla", ui-sans-serif, system-ui, sans-serif;
+  --m-font-bn: "Anek Bangla", "Schibsted Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --m-font-mono: "Fragment Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  /* scale: 12 13 15 17 20 24 30 38 48 — steps of ~1.25 above body, tighter below */
+  --m-text-xs: 0.75rem;     /* 12 · meta, table heads */
+  --m-text-sm: 0.8125rem;   /* 13 · hints, dense UI */
+  --m-text-md: 0.9375rem;   /* 15 · body, controls */
+  --m-text-lg: 1.0625rem;   /* 17 · lead text */
+  --m-text-xl: 1.25rem;     /* 20 · card titles */
+  --m-text-2xl: 1.5rem;     /* 24 · section titles */
+  --m-text-3xl: 1.875rem;   /* 30 · page titles */
+  --m-text-4xl: 2.375rem;   /* 38 · hero on tool pages */
+  --m-text-5xl: 3rem;       /* 48 · marketing only */
+
+  --m-leading-tight: 1.15;
+  --m-leading-snug: 1.3;
+  --m-leading: 1.55;
+
+  --m-weight: 400;
+  --m-weight-medium: 500;
+  --m-weight-strong: 600;  /* rare emphasis only */
+
+  /* ---------- space: 4px grid ---------- */
+  --m-s-1: 4px;
+  --m-s-2: 8px;
+  --m-s-3: 12px;
+  --m-s-4: 16px;
+  --m-s-5: 20px;
+  --m-s-6: 24px;
+  --m-s-8: 32px;
+  --m-s-10: 40px;
+  --m-s-12: 48px;
+  --m-s-16: 64px;
+  --m-s-20: 80px;
+  --m-s-24: 96px;
+
+  /* ---------- size ---------- */
+  --m-control-sm: 28px;
+  --m-control: 36px;
+  --m-control-lg: 44px;
+  --m-measure: 64ch;        /* max line length for prose */
+  --m-page: 1120px;         /* max page width */
+  --m-page-narrow: 720px;
+  --m-page-wide: 1320px;     /* homepages, galleries */
+
+  /* ---------- shape ---------- */
+  --m-radius-sm: 5px;       /* tags, keycaps, checkboxes */
+  --m-radius: 8px;          /* controls, rows */
+  --m-radius-lg: 12px;      /* cards */
+  --m-radius-xl: 16px;      /* dialogs, panels */
+  --m-radius-full: 999px;   /* switches, avatars only */
+  --m-border: 1px;
+
+  /* ---------- motion ---------- */
+  --m-ease: cubic-bezier(0.22, 1, 0.36, 1);  /* the only curve */
+  --m-fast: 140ms;  /* hover, press, toggles */
+  --m-base: 200ms;  /* menus, popovers */
+  --m-slow: 360ms;  /* entrances, sheets */
+
+  /* ---------- charts ----------
+     Series colors in order. They follow the theme, so charts work in light and dark. */
+  --m-chart-1: var(--m-ink);
+  --m-chart-2: var(--m-signal);
+  --m-chart-3: var(--m-info);
+  --m-chart-4: var(--m-ok);
+  --m-chart-5: var(--m-warn);
+  --m-chart-6: var(--m-ink-3);
+
+  /* ---------- icons ----------
+     Lucide, used as masks so they take any color: background: currentColor; mask: var(--m-icon-check) */
+  --m-icon-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  --m-icon-check: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E");
+  --m-icon-x: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 6 6 18M6 6l12 12'/%3E%3C/svg%3E");
+  --m-icon-calendar: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 2v4M16 2v4'/%3E%3Crect width='18' height='18' x='3' y='4' rx='2'/%3E%3Cpath d='M3 10h18'/%3E%3C/svg%3E");
+  --m-icon-chevron-right: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m9 18 6-6-6-6'/%3E%3C/svg%3E");
+  --m-icon-sort: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m7 15 5 5 5-5M7 9l5-5 5 5'/%3E%3C/svg%3E");
+  --m-icon-arrow-up: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12 7-7 7 7M12 19V5'/%3E%3C/svg%3E");
+  --m-icon-star: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z'/%3E%3C/svg%3E");
+  --m-icon-search: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E");
+  --m-icon-clock: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='M12 6v6l4 2'/%3E%3C/svg%3E");
+
+  /* ---------- layers ---------- */
+  --m-z-sticky: 10;
+  --m-z-popover: 40;
+  --m-z-dialog: 50;
+  --m-z-toast: 60;
+
+  /* ---------- color: light (default) ----------
+     Warm paper neutrals. One accent, "signal", used for the single most
+     important thing on a screen, focus, and selection. Never for decoration. */
+  color-scheme: light;
+
+  --m-bg: #f7f4ee;          /* page */
+  --m-surface: #fdfbf7;     /* cards, inputs */
+  --m-sunken: #efe9df;      /* wells, code, table stripes */
+  --m-hover: #ebe5da;       /* hover fill on neutral things */
+
+  --m-line: rgb(31 27 22 / 0.1);         /* hairline */
+  --m-line-strong: rgb(31 27 22 / 0.26); /* input borders, dividers that matter */
+
+  --m-ink: #1f1b16;         /* primary text, primary button */
+  --m-ink-2: #5e554a;       /* secondary text */
+  --m-ink-3: #766d61;       /* hints, placeholders, meta (AA on bg) */
+  --m-on-ink: #fdfbf7;      /* text on ink fills */
+
+  --m-signal: #c73d15;      /* the accent, 5:1 with white */
+  --m-signal-hover: #ad3410;
+  --m-signal-soft: #fbe4da;
+  --m-signal-text: #b23510; /* accent as text, AA on bg */
+  --m-on-signal: #fffaf7;
+
+  --m-ok: #1f7a4d;
+  --m-ok-soft: #dcefe3;
+  --m-warn: #8f5b00;
+  --m-warn-soft: #f7ead0;
+  --m-bad: #b4231f;
+  --m-bad-soft: #f8dedb;
+  --m-info: #2a5db0;
+  --m-info-soft: #dfe7f5;
+
+  --m-focus: 0 0 0 2px var(--m-bg), 0 0 0 4px var(--m-signal);
+  --m-shadow-sm: 0 1px 2px rgb(31 27 22 / 0.06);
+  --m-shadow-pop: 0 0 0 1px rgb(31 27 22 / 0.08), 0 8px 24px rgb(31 27 22 / 0.08);
+  --m-shadow-dialog: 0 0 0 1px rgb(31 27 22 / 0.08), 0 24px 56px rgb(31 27 22 / 0.16);
+  --m-scrim: rgb(31 27 22 / 0.4);
+}
+
+/* ---------- color: dark ----------
+   Not inverted light. Surfaces get lighter as they come forward. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --m-bg: #161513;
+  --m-surface: #1c1a18;
+  --m-sunken: #12110f;
+  --m-hover: #262421;
+
+  --m-line: rgb(239 233 222 / 0.09);
+  --m-line-strong: rgb(239 233 222 / 0.22);
+
+  --m-ink: #efe9de;
+  --m-ink-2: #aaa398;
+  --m-ink-3: #8a847a;
+  --m-on-ink: #161513;
+
+  --m-signal: #f2643a;
+  --m-signal-hover: #ff7a52;
+  --m-signal-soft: #3a1d12;
+  --m-signal-text: #ff8a63;
+  --m-on-signal: #180904;
+
+  --m-ok: #5cc48c;
+  --m-ok-soft: #14291d;
+  --m-warn: #e2b04f;
+  --m-warn-soft: #2e2410;
+  --m-bad: #f2726a;
+  --m-bad-soft: #351816;
+  --m-info: #7ea6ec;
+  --m-info-soft: #16223a;
+
+  --m-shadow-sm: none;
+    --m-shadow-pop: 0 0 0 1px rgb(239 233 222 / 0.1), 0 12px 32px rgb(0 0 0 / 0.5);
+  --m-shadow-dialog: 0 0 0 1px rgb(239 233 222 / 0.1), 0 28px 72px rgb(0 0 0 / 0.6);
+  --m-scrim: rgb(0 0 0 / 0.6);
+}
+
+/* Follow the OS until the user picks a theme. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+
+    --m-bg: #161513;
+    --m-surface: #1c1a18;
+    --m-sunken: #12110f;
+    --m-hover: #262421;
+
+    --m-line: rgb(239 233 222 / 0.09);
+    --m-line-strong: rgb(239 233 222 / 0.22);
+
+    --m-ink: #efe9de;
+    --m-ink-2: #aaa398;
+    --m-ink-3: #8a847a;
+    --m-on-ink: #161513;
+
+    --m-signal: #f2643a;
+    --m-signal-hover: #ff7a52;
+    --m-signal-soft: #3a1d12;
+    --m-signal-text: #ff8a63;
+    --m-on-signal: #180904;
+
+    --m-ok: #5cc48c;
+    --m-ok-soft: #14291d;
+    --m-warn: #e2b04f;
+    --m-warn-soft: #2e2410;
+    --m-bad: #f2726a;
+    --m-bad-soft: #351816;
+    --m-info: #7ea6ec;
+    --m-info-soft: #16223a;
+
+    --m-shadow-sm: none;
+    --m-shadow-pop: 0 0 0 1px rgb(239 233 222 / 0.1), 0 12px 32px rgb(0 0 0 / 0.5);
+    --m-shadow-dialog: 0 0 0 1px rgb(239 233 222 / 0.1), 0 28px 72px rgb(0 0 0 / 0.6);
+    --m-scrim: rgb(0 0 0 / 0.6);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --m-fast: 0ms;
+    --m-base: 0ms;
+    --m-slow: 0ms;
+  }
+}
