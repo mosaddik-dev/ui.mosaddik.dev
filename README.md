@@ -32,6 +32,7 @@ Works the same in React: use the classes with `className`.
 | `agent.md` | Instructions for coding agents, served at `/agent.md`. The docs' Copy prompt button points agents here |
 | `llms.txt` | Short pointer to `agent.md` for agents that look for it |
 | `releases.html` | Release notes, served at `/releases`. Add each release at the top |
+| `sitemap.xml`, `robots.txt` | For search engines. Add new pages to the sitemap and update `lastmod` when a page changes |
 
 ## Rules for changing it
 
@@ -59,7 +60,15 @@ import "mosaddik-ui";        // all the CSS
 import "mosaddik-ui/ui.js";  // optional behavior, client code only
 ```
 
-It's also on jsDelivr and unpkg, for example `https://cdn.jsdelivr.net/npm/mosaddik-ui@1/v1/mosaddik.css`. To release, bump the version as described above, then run `npm publish`.
+It's also on jsDelivr and unpkg, for example `https://cdn.jsdelivr.net/npm/mosaddik-ui@1/v1/mosaddik.css`.
+
+To release: bump the version as described above, commit, then push a matching tag:
+
+```sh
+git tag v1.4.1 && git push origin main v1.4.1
+```
+
+`.github/workflows/publish.yml` publishes it to npm through trusted publishing, so no token or one-time code is needed. The tag must match `package.json`, or the workflow stops.
 
 ## Deploy
 

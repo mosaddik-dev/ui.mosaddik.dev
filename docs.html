@@ -216,7 +216,7 @@
         <!-- ================================================= install -->
         <section class="d-section" id="install">
           <h2>Install</h2>
-          <p>Download a copy into your project, or link the CDN. A site with its own copy keeps working even if this site is down. The script is only needed for menus, dialogs, tabs, toasts, copy buttons, the pickers and the theme switch.</p>
+          <p>Download a copy into your project, install it from npm, or link the CDN. A site with its own copy keeps working even if this site is down. The script is only needed for menus, dialogs, tabs, toasts, copy buttons, the pickers and the theme switch.</p>
           <h3>Download</h3>
           <p>One folder with the stylesheets and the script. Put it where your site serves static files, like public/, and link it from there. To update, download it again and replace the folder.</p>
           <div class="m-row d-download">
@@ -233,6 +233,15 @@
 &lt;link rel="stylesheet" href="https://ui.mosaddik.dev/v1/mosaddik.css"&gt;
 &lt;script src="https://ui.mosaddik.dev/v1/ui.js" defer&gt;&lt;/script&gt;
 </code></pre>
+          <h3 id="npm">npm</h3>
+          <p>For projects with a bundler, like Vite, Next.js, Astro or SvelteKit. Import the script in client code only, and keep the theme snippet below in the page head.</p>
+<pre class="d-block"><code>
+npm install mosaddik-ui
+
+import "mosaddik-ui";        // all the CSS
+import "mosaddik-ui/ui.js";  // the script
+</code></pre>
+          <p>Without a bundler, the same files are on jsDelivr: <code>https://cdn.jsdelivr.net/npm/mosaddik-ui@1/v1/mosaddik.css</code>. It's a second CDN that doesn't depend on this site.</p>
           <h3>Theme without a flash</h3>
           <p>The page follows the system theme until someone picks one. Put this in the head, before the stylesheet, so a saved choice applies before first paint.</p>
 <pre class="d-block"><code>
