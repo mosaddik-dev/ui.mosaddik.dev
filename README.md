@@ -46,9 +46,20 @@ Works the same in React: use the classes with `className`.
 
 Run `python3 scripts/build.py` before every deploy. It reads the version from `package.json` and writes `download/mosaddik-ui-<version>.zip` (that release) and `download/mosaddik-ui.zip` (always the newest). Bump the version in `package.json`, `index.html` (`.d-version`), `agent.md` and the download links in `index.html` together.
 
-## npm (later)
+## npm
 
-`package.json` is ready to publish as `mosaddik-ui`. Before the first `npm publish`: check the name is free, add a license, and remove `"private": true`. After that, the kit is also on jsDelivr and unpkg (for example `https://cdn.jsdelivr.net/npm/mosaddik-ui@1/v1/mosaddik.css`), a second CDN that doesn't depend on this Vercel project. Update the npm part of `agent.md` when it ships.
+Published as [`mosaddik-ui`](https://www.npmjs.com/package/mosaddik-ui) under the MIT license:
+
+```sh
+npm install mosaddik-ui
+```
+
+```js
+import "mosaddik-ui";        // all the CSS
+import "mosaddik-ui/ui.js";  // optional behavior, client code only
+```
+
+It's also on jsDelivr and unpkg, for example `https://cdn.jsdelivr.net/npm/mosaddik-ui@1/v1/mosaddik.css`. To release, bump the version as described above, then run `npm publish`.
 
 ## Deploy
 

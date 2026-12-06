@@ -48,7 +48,18 @@ For quick prototypes and mosaddik.dev's own tools, which should get fixes the mo
 
 ### npm
 
-Not published yet. Don't run `npm install mosaddik-ui`; use A or B. When it ships, it will be announced on the releases page.
+For projects with a bundler (Vite, Next.js, Astro, SvelteKit):
+
+```sh
+npm install mosaddik-ui
+```
+
+```js
+import "mosaddik-ui";        // all the CSS: fonts, tokens, base, components
+import "mosaddik-ui/ui.js";  // behavior; import it in client code only
+```
+
+Keep the theme script from A in the page `<head>`. Without a bundler, the same files are on the npm CDNs: `https://cdn.jsdelivr.net/npm/mosaddik-ui@1/v1/mosaddik.css` and `https://cdn.jsdelivr.net/npm/mosaddik-ui@1/v1/ui.js`.
 
 ### Either way
 
