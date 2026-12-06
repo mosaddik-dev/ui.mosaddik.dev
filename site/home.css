@@ -93,7 +93,7 @@
 
 /* ---------- small screens ---------- */
 @media (max-width: 1080px) {
-  .h-groups { --m-cols: 2 !important; }
+  .h-groups, .h-ways { --m-cols: 2 !important; }
   .h-hero { grid-template-columns: 1fr; gap: var(--m-s-10); padding-top: var(--m-s-10); }
   .h-hero h1 { max-width: 18ch; }
   .h-split { grid-template-columns: 1fr; gap: var(--m-s-8); }

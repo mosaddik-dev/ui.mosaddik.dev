@@ -23,6 +23,7 @@
     <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
     <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></symbol>
     <symbol id="i-sparkle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></symbol>
+    <symbol id="i-package" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><path d="m3.3 7 7.703 4.734a2 2 0 0 0 1.994 0L20.7 7"/><path d="m7.5 4.27 9 5.15"/></symbol>
     <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol>
     <symbol id="i-chevron-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></symbol>
     <symbol id="i-chevron-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></symbol>
@@ -197,13 +198,13 @@
     </a>
   </section>
 
-  <!-- ============================================ three ways in -->
+  <!-- ============================================ four ways in -->
   <section class="h-section m-container m-container--wide" id="start">
     <div class="h-section__head">
-      <h2>Three ways to start</h2>
-      <p>Most people hand it to an agent. Every way ends with the same two lines in your page.</p>
+      <h2>Four ways to start</h2>
+      <p>Most people hand it to an agent. Every way gives you the same stylesheet and script.</p>
     </div>
-    <div class="m-grid h-ways" style="--m-cols:3" data-reveal="stagger">
+    <div class="m-grid h-ways" style="--m-cols:4" data-reveal="stagger">
       <article class="m-card m-card__body h-way">
         <svg class="h-way__ico"><use href="#i-sparkle"></use></svg>
         <h3>Ask your agent</h3>
@@ -215,6 +216,15 @@
         <h3>Download a copy</h3>
         <p class="m-muted">Put the folder in your site and link it from there. Your pages keep working even if this site is down.</p>
         <a class="m-btn" href="download/mosaddik-ui.zip" download><svg><use href="#i-download"></use></svg>Download v1.4</a>
+      </article>
+      <article class="m-card m-card__body h-way">
+        <svg class="h-way__ico"><use href="#i-package"></use></svg>
+        <h3>Install from npm</h3>
+        <p class="m-muted">For projects with a bundler. Then import "mosaddik-ui" for the CSS and "mosaddik-ui/ui.js" for the script.</p>
+        <div class="m-input-group">
+          <input class="m-input m-input--mono" id="npm-install" value="npm install mosaddik-ui" readonly aria-label="npm install command">
+          <button class="m-btn m-btn--sm" type="button" data-copy="#npm-install"><span data-copy-label>Copy</span></button>
+        </div>
       </article>
       <article class="m-card m-card__body h-way">
         <svg class="h-way__ico"><use href="#i-globe"></use></svg>
