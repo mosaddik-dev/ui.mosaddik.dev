@@ -1,6 +1,6 @@
 {
   "name": "mosaddik-ui",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "description": "The component kit behind every mosaddik.dev tool. Plain CSS and one optional script, no framework and no build step.",
   "homepage": "https://ui.mosaddik.dev",
   "repository": {

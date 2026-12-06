@@ -32,7 +32,7 @@ Then put this in the `<head>` of every page, in this order:
 
 - Commit the `mosaddik-ui/` folder. Never edit its files. Project styles go in the project's own CSS.
 - To update later, download the zip again and replace the folder. `mosaddik-ui/VERSION` shows which version is in place, and https://ui.mosaddik.dev/releases says what changed.
-- To pin an exact release, use `https://ui.mosaddik.dev/download/mosaddik-ui-1.4.0.zip`.
+- To pin an exact release, use `https://ui.mosaddik.dev/download/mosaddik-ui-1.4.1.zip`.
 
 ### B. Link the CDN
 

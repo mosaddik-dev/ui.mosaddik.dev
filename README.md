@@ -65,7 +65,7 @@ It's also on jsDelivr and unpkg, for example `https://cdn.jsdelivr.net/npm/mosad
 To release: bump the version as described above, commit, then push a matching tag:
 
 ```sh
-git tag v1.4.1 && git push origin main v1.4.1
+git tag v1.4.2 && git push origin main v1.4.2
 ```
 
 `.github/workflows/publish.yml` publishes it to npm through trusted publishing, so no token or one-time code is needed. The tag must match `package.json`, or the workflow stops.
