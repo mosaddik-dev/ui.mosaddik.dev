@@ -45,5 +45,7 @@
         }
       ]
     }
-  ]
+  ],
+  "buildCommand": "node scripts/static-copy.mjs ui --keep=/v1,/agent.md,/llms.txt,/download",
+  "outputDirectory": "dist"
 }
