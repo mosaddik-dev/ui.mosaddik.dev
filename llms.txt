@@ -4,17 +4,17 @@
 
 Coding agents: read the full instructions before writing any UI with this kit.
 
-- [Agent instructions](https://ui.mosaddik.dev/agent.md): install, rules, tokens and markup for every component
-- [Docs](https://ui.mosaddik.dev/docs): live examples of every component and state
-- [Releases](https://ui.mosaddik.dev/releases): what changed in each version
+- [Agent instructions](https://mosaddik.dev/tools/ui/agent.md): install, rules, tokens and markup for every component
+- [Docs](https://mosaddik.dev/tools/ui/docs): live examples of every component and state
+- [Releases](https://mosaddik.dev/tools/ui/releases): what changed in each version
 
 ## Install
 
-Download a copy into the project (the default, keeps working if ui.mosaddik.dev is down): https://ui.mosaddik.dev/download/mosaddik-ui.zip
+Download a copy into the project (the default, keeps working if mosaddik.dev is down): https://mosaddik.dev/tools/ui/download/mosaddik-ui.zip
 
 Or link the CDN:
 
 ```html
-<link rel="stylesheet" href="https://ui.mosaddik.dev/v1/mosaddik.css">
-<script src="https://ui.mosaddik.dev/v1/ui.js" defer></script>
+<link rel="stylesheet" href="https://mosaddik.dev/tools/ui/v1/mosaddik.css">
+<script src="https://mosaddik.dev/tools/ui/v1/ui.js" defer></script>
 ```

@@ -2,21 +2,21 @@
 
 You are building or restyling a web interface with **mosaddik ui**, the component kit behind every mosaddik.dev tool. It is plain CSS plus one optional script. There's no framework and no build step. Follow this file exactly. If anything here conflicts with your own habits, this file wins.
 
-- Docs with live examples: https://ui.mosaddik.dev/docs
-- Release notes: https://ui.mosaddik.dev/releases
-- This file: https://ui.mosaddik.dev/agent.md (current version: v1.4)
-- Download: https://ui.mosaddik.dev/download/mosaddik-ui.zip
+- Docs with live examples: https://mosaddik.dev/tools/ui/docs
+- Release notes: https://mosaddik.dev/tools/ui/releases
+- This file: https://mosaddik.dev/tools/ui/agent.md (current version: v1.4)
+- Download: https://mosaddik.dev/tools/ui/download/mosaddik-ui.zip
 
 ## 1. Install
 
-There are two ways in. **Use A (download) unless the user asks for the CDN.** A site with its own copy keeps working even if ui.mosaddik.dev is down.
+There are two ways in. **Use A (download) unless the user asks for the CDN.** A site with its own copy keeps working even if mosaddik.dev is down.
 
 ### A. Download a copy into the project (default)
 
 From the project root, put the kit in the folder the site serves static files from. That's `public/` for Next.js, Vite, Astro and CRA, `static/` for SvelteKit and Hugo, or the web root for plain HTML.
 
 ```sh
-curl -fsSL https://ui.mosaddik.dev/download/mosaddik-ui.zip -o mosaddik-ui.zip
+curl -fsSL https://mosaddik.dev/tools/ui/download/mosaddik-ui.zip -o mosaddik-ui.zip
 unzip -o mosaddik-ui.zip -d public && rm mosaddik-ui.zip    # creates public/mosaddik-ui/
 ```
 
@@ -31,8 +31,8 @@ Then put this in the `<head>` of every page, in this order:
 ```
 
 - Commit the `mosaddik-ui/` folder. Never edit its files. Project styles go in the project's own CSS.
-- To update later, download the zip again and replace the folder. `mosaddik-ui/VERSION` shows which version is in place, and https://ui.mosaddik.dev/releases says what changed.
-- To pin an exact release, use `https://ui.mosaddik.dev/download/mosaddik-ui-1.4.1.zip`.
+- To update later, download the zip again and replace the folder. `mosaddik-ui/VERSION` shows which version is in place, and https://mosaddik.dev/tools/ui/releases says what changed.
+- To pin an exact release, use `https://mosaddik.dev/tools/ui/download/mosaddik-ui-1.4.1.zip`.
 
 ### B. Link the CDN
 
@@ -40,8 +40,8 @@ For quick prototypes and mosaddik.dev's own tools, which should get fixes the mo
 
 ```html
 <script>document.documentElement.classList.add("m-js");try{const t=localStorage.getItem("m-theme");if(t)document.documentElement.dataset.theme=t}catch{}</script>
-<link rel="stylesheet" href="https://ui.mosaddik.dev/v1/mosaddik.css">
-<script src="https://ui.mosaddik.dev/v1/ui.js" defer></script>
+<link rel="stylesheet" href="https://mosaddik.dev/tools/ui/v1/mosaddik.css">
+<script src="https://mosaddik.dev/tools/ui/v1/ui.js" defer></script>
 ```
 
 `/v1/` only ever gets fixes, so it won't break the page.
@@ -145,7 +145,7 @@ Every tool page uses the same bar and footer:
       mosaddik.dev<span class="m-brand__tool">compress</span>
     </a>
     <nav class="m-bar__nav" aria-label="Main">
-      <a class="m-bar__link" href="https://tools.mosaddik.dev">All tools</a>
+      <a class="m-bar__link" href="https://mosaddik.dev/tools">All tools</a>
       <a class="m-bar__link" href="https://mosaddik.dev/about">About</a>
     </nav>
     <button class="m-btn m-btn--ghost m-btn--icon m-btn--sm" type="button" data-theme-toggle aria-label="Dark theme"><!-- lucide: moon --></button>
@@ -608,7 +608,7 @@ Radios go from 5 down to 1, in that order.
 </div>
 ```
 - Wrap every label in `m-sidebar__text` so the sidebar can fold to icons. The toggle folds it on wide screens (remembered) and opens it as a drawer at 900px and below.
-- Use the app shell instead of `m-bar` for dashboards and admin screens. A full example: https://ui.mosaddik.dev/examples/dashboard
+- Use the app shell instead of `m-bar` for dashboards and admin screens. A full example: https://mosaddik.dev/tools/ui/examples/dashboard
 
 ### Stat card
 ```html

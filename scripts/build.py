@@ -30,15 +30,15 @@ web root), then add to the <head> of every page:
   <script src="/mosaddik-ui/ui.js" defer></script>
 
 Don't edit these files. To update, download the newest zip and replace the folder:
-  https://ui.mosaddik.dev/download/mosaddik-ui.zip
+  https://mosaddik.dev/tools/ui/download/mosaddik-ui.zip
 
 fonts.css loads the three fonts from Google Fonts. For no outside requests at
 all, host the fonts yourself, link tokens.css, base.css and components.css in
 that order instead of mosaddik.css, and set --m-font, --m-font-bn and
 --m-font-mono on :root.
 
-How to use every component: https://ui.mosaddik.dev/agent.md
-What changed: https://ui.mosaddik.dev/releases
+How to use every component: https://mosaddik.dev/tools/ui/agent.md
+What changed: https://mosaddik.dev/tools/ui/releases
 """
 
 out = ROOT / "download"

@@ -15,7 +15,8 @@ const [name, ...rest] = process.argv.slice(2);
 if (!/^[a-z0-9-]+$/.test(name || '')) { console.error('usage: node scripts/static-copy.mjs <name>'); process.exit(1); }
 const opt = (k) => rest.find((a) => a.startsWith(`--${k}=`))?.split('=')[1] ?? '';
 const list = (k) => opt(k).split(',').filter(Boolean);
-const base = `/tools/${name}`, out = join('dist', 'tools', name);
+// "tools" is the old hub: its blog, Bangla page and privacy page go straight under /tools (/tools/blog, /tools/bn, ...)
+const base = name === 'tools' ? '/tools' : `/tools/${name}`, out = join('dist', ...base.split('/').filter(Boolean));
 const fromHost = `https://${name}.mosaddik.dev`, toHost = `https://mosaddik.dev${base}`;
 const keep = list('keep'), allow = list('allow'), src = opt('src') || '.';
 const esc = (t) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');

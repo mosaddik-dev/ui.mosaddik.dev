@@ -44,8 +44,38 @@
           "value": "public, max-age=300, stale-while-revalidate=86400"
         }
       ]
+    },
+    {
+      "source": "/tools/ui/v1/(.*)",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600, stale-while-revalidate=86400"
+        }
+      ]
+    },
+    {
+      "source": "/tools/ui/(agent.md|llms.txt)",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        },
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, stale-while-revalidate=86400"
+        }
+      ]
     }
   ],
-  "buildCommand": "node scripts/static-copy.mjs ui --keep=/v1,/agent.md,/llms.txt,/download",
+  "buildCommand": "node scripts/static-copy.mjs ui",
   "outputDirectory": "dist"
 }

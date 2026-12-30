@@ -11,8 +11,8 @@ python3 -m http.server 4417   # then open http://localhost:4417
 ## Use it in a project
 
 ```html
-<link rel="stylesheet" href="https://ui.mosaddik.dev/v1/mosaddik.css">
-<script src="https://ui.mosaddik.dev/v1/ui.js" defer></script>
+<link rel="stylesheet" href="https://mosaddik.dev/tools/ui/v1/mosaddik.css">
+<script src="https://mosaddik.dev/tools/ui/v1/ui.js" defer></script>
 ```
 
 Works the same in React: use the classes with `className`.

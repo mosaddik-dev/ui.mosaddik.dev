@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ui.mosaddik.dev/sitemap.xml
+Sitemap: https://mosaddik.dev/tools/ui/sitemap.xml
